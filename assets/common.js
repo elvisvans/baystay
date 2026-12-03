@@ -1,5 +1,11 @@
-/** BayStay shared helpers — LN editorial v1 + coastal */
-const PRICE_LABELS = { 1: "經濟 $", 2: "中檔 $$", 3: "舒適 $$$", 4: "豪華 $$$$" };
+/** BayStay shared helpers — LN editorial coastal */
+const PRICE_LABELS = {
+  1: "經濟 $",
+  2: "中檔 $$",
+  3: "舒適 $$$",
+  4: "豪華 $$$$",
+  5: "奢華 $$$$$",
+};
 const REGION_LABELS = { gba: "大灣區", asia: "亞洲熱門" };
 const COUNTRY_LABELS = { MO: "澳門", CN: "中國", HK: "香港", TH: "泰國", JP: "日本", KR: "韓國" };
 
@@ -16,6 +22,7 @@ const CITY_CHIPS = [
   { key: "phuket", label: "普吉" },
   { key: "huahin", label: "華欣" },
   { key: "samui", label: "蘇梅" },
+  { key: "krabi", label: "甲米" },
   { key: "tokyo", label: "東京" },
   { key: "osaka", label: "大阪" },
   { key: "kyoto", label: "京都" },
@@ -24,63 +31,116 @@ const CITY_CHIPS = [
   { key: "seoul", label: "首爾" },
   { key: "jeju", label: "濟州" },
   { key: "busan", label: "釜山" },
+  { key: "other", label: "其他" },
 ];
 
-const FALLBACK_IMG = (function () {
+const FEATURES_LIST = [
+  {
+    slug: "2026-10-21-taipa-village-halfday.html",
+    date: "2026-10-21",
+    location: "澳門氹仔",
+    title: "氹仔舊城半日：官也街、小吃與一晚歇腳",
+    lead: "先在官也街慢慢吃、慢慢買，再走到龍環葡韻歇腳拍照。半日節奏，連回站內酒店。",
+    image: "assets/features/taipa-village-16x9.jpg",
+    webp: "assets/features/taipa-village-16x9.webp",
+  },
+  {
+    slug: "2026-10-20-coloane-slow-halfday.html",
+    date: "2026-10-20",
+    location: "澳門路環",
+    title: "路環半日慢步：碼頭、蛋撻與一晚海邊歇腳",
+    lead: "從恩尼斯前地買蛋撻，沿十月初五馬路走到碼頭與譚公廟，再把晚上留給海邊泳池。",
+    image: "assets/features/coloane-village-16x9.jpg",
+    webp: "assets/features/coloane-village-16x9.webp",
+  },
+  {
+    slug: "2026-10-19-peninsula-slow-morning.html",
+    date: "2026-10-19",
+    location: "澳門半島",
+    title: "澳門半島慢晨：古堡海景與老城小吃",
+    lead: "先在古堡與河畔住下來，再沿半島老城慢慢走、慢慢吃。三站節奏，連回站內住宿。",
+    image: "assets/features/peninsula-fort-16x9.jpg",
+    webp: "assets/features/peninsula-fort-16x9.webp",
+  },
+  {
+    slug: "2026-10-19-cotai-food-walk.html",
+    date: "2026-10-19",
+    location: "澳門路氹",
+    title: "路氹午後散步：從泳池走到餐桌",
+    lead: "先在酒店泳池放鬆，再沿威尼斯人、倫敦人與銀河一帶慢慢用餐。三站節奏，連回站內住宿。",
+    image: "assets/features/cotai-strip-16x9.jpg",
+    webp: "assets/features/cotai-strip-16x9.webp",
+  },
+];
+
+const SCRIPT_BASE = (function () {
   try {
     if (typeof document !== "undefined" && document.currentScript && document.currentScript.src) {
-      return new URL("cover-fallback.jpg", document.currentScript.src).href;
+      return new URL("../", document.currentScript.src).href;
     }
   } catch (e) {}
-  return "assets/cover-fallback.jpg";
+  return "";
 })();
 
-const CACHE_V = "20261021b";
+const FALLBACK_IMG = SCRIPT_BASE ? SCRIPT_BASE + "assets/cover-fallback.jpg" : "assets/cover-fallback.jpg";
+const CACHE_V = "20261203a";
+
+let _listingsPromise = null;
 
 async function loadListings() {
-  const res = await fetch("data/listings.json?v=" + CACHE_V);
-  if (!res.ok) throw new Error("無法載入 listings.json（請用本機靜態伺服器開啟）");
-  const data = await res.json();
-  const rows = Array.isArray(data) ? data : data.listings || [];
-  const listings = rows.filter((l) => l.status === "published");
-  return { site: data && data.site, listings };
+  if (_listingsPromise) return _listingsPromise;
+  const dataUrl = (SCRIPT_BASE ? SCRIPT_BASE + "data/listings.json" : "data/listings.json") + "?v=" + CACHE_V;
+  _listingsPromise = fetch(dataUrl)
+    .then(async (res) => {
+      if (!res.ok) throw new Error("無法載入住宿資料（請透過靜態伺服器或線上網址開啟）");
+      const data = await res.json();
+      const rows = Array.isArray(data) ? data : data.listings || [];
+      const listings = rows.filter((l) => l.status !== "draft");
+      return { site: data && data.site, listings };
+    })
+    .catch((err) => {
+      _listingsPromise = null;
+      throw err;
+    });
+  return _listingsPromise;
 }
 
-/** Append UTM at render-time; does not mutate listings.json fields. */
+/** Append UTM parameters safely at render time without mutating source objects. */
 function withUtm(url, params) {
-  if (!url) return url;
+  if (!url) return "";
   try {
-    const u = new URL(url, typeof location !== "undefined" ? location.href : "https://elvisvans.github.io");
+    const u = new URL(url, typeof location !== "undefined" ? location.href : "https://elvisvans.github.io/baystay/");
     Object.keys(params || {}).forEach((k) => {
       if (params[k] != null && params[k] !== "") u.searchParams.set(k, params[k]);
     });
     return u.toString();
   } catch (e) {
-    const sep = String(url).indexOf("?") >= 0 ? "&" : "?";
-    const qs = Object.keys(params || {})
-      .filter((k) => params[k] != null && params[k] !== "")
-      .map((k) => encodeURIComponent(k) + "=" + encodeURIComponent(params[k]))
-      .join("&");
-    return qs ? url + sep + qs : url;
+    return String(url);
   }
 }
 
-/** Featured primary booking CTA only. */
-function featuredBookingUrl(l) {
-  const raw = l && l.booking_url;
+/** Outbound booking URL with consistent UTM attribution. */
+function bookingUrlWithUtm(l) {
+  const raw = l && l.booking_url ? String(l.booking_url).trim() : "";
   if (!raw) return "";
-  if (l.featured === true) {
-    return withUtm(raw, {
-      utm_source: "baystay",
-      utm_medium: "cta",
-      utm_campaign: "featured",
-    });
-  }
-  return raw;
+  return withUtm(raw, {
+    utm_source: "baystay",
+    utm_medium: "cta",
+    utm_campaign: l.featured === true ? "featured" : "directory",
+  });
+}
+
+function featuredBookingUrl(l) {
+  return bookingUrlWithUtm(l);
 }
 
 function priceLabel(tier) {
   return PRICE_LABELS[tier] || `價位 ${tier}`;
+}
+
+function priceSymbols(tier) {
+  const n = Math.min(5, Math.max(1, Number(tier) || 1));
+  return "$".repeat(n);
 }
 
 function stars(score) {
@@ -94,7 +154,20 @@ function listingImage(l) {
     if (typeof p === "string" && p) return p;
     if (p && (p.url || p.src)) return p.url || p.src;
   }
-  return l.photo || l.image_url || l.cover_image || FALLBACK_IMG;
+  const url = l.photo || l.image_url || l.cover_image || "";
+  return url ? String(url).trim() : FALLBACK_IMG;
+}
+
+/** Rewrite full-size Wikimedia Commons originals to scaled thumbnail URLs. */
+function toThumbUrl(url, width) {
+  if (!url || url === FALLBACK_IMG) return FALLBACK_IMG;
+  const w = width || 800;
+  const clean = String(url).split("?")[0];
+  const m = clean.match(/^https?:\/\/upload\.wikimedia\.org\/wikipedia\/commons\/[0-9a-f]\/[0-9a-f]{2}\/([^/]+)$/i);
+  if (m && !/\.djvu$/i.test(m[1])) {
+    return "https://commons.wikimedia.org/wiki/Special:FilePath/" + m[1] + "?width=" + w;
+  }
+  return url;
 }
 
 function nearbyFoodItems(l) {
@@ -108,11 +181,6 @@ function nearbyFoodItems(l) {
     })
     .filter(Boolean)
     .slice(0, 2);
-}
-
-function priceSymbols(tier) {
-  const n = Math.min(4, Math.max(1, Number(tier) || 1));
-  return "$".repeat(n);
 }
 
 function prefersReducedMotion() {
@@ -130,49 +198,23 @@ function cardBits(l) {
   return bits.join(" · ");
 }
 
-function imgDivHTML(l, extraClass) {
-  const img = listingImage(l);
-  const safeImg = escapeHtml(img);
-  const cls = (extraClass || "card-img").trim();
-  if (prefersReducedMotion()) {
-    return `<div class="${cls} is-loaded" style="background-image:url('${safeImg}')" role="img" aria-label="${escapeHtml(l.name_zh)}"></div>`;
-  }
-  return `<div class="${cls}" data-src="${safeImg}" role="img" aria-label="${escapeHtml(l.name_zh)}"></div>`;
+function cardMediaHTML(l, width, eager) {
+  const orig = listingImage(l);
+  const thumb = toThumbUrl(orig, width || 720);
+  const loadingAttr = eager ? 'loading="eager"' : 'loading="lazy"';
+  const badge = l.featured ? '<span class="card-badge-featured">精選</span>' : "";
+  return `<div class="card-media">
+    <img src="${escapeHtml(thumb)}" data-orig-src="${escapeHtml(orig)}" alt="${escapeHtml(l.name_zh)}" ${loadingAttr} decoding="async" />
+    ${badge}
+  </div>`;
 }
 
-function cardHTML(l) {
-  const tagLine = l.featured
-    ? `<span class="tag">精選</span>`
-    : `<span class="city-label">${escapeHtml(l.city)}</span>`;
-  const highs = (l.highlights || []).filter(Boolean).slice(0, 3);
-  const highHtml = highs.length
-    ? `<ul class="card-highlights">${highs.map((h) => `<li>${escapeHtml(h)}</li>`).join("")}</ul>`
-    : "";
-  const foods = nearbyFoodItems(l);
-  const foodHtml = foods.length
-    ? `<p class="card-food"><span class="food-label">附近美食</span> ${foods.map(escapeHtml).join(" · ")}</p>`
-    : "";
-  return `
-    <article class="card">
-      <a href="listing.html?id=${encodeURIComponent(l.id)}" style="display:contents;color:inherit;text-decoration:none">
-        ${imgDivHTML(l, "card-img")}
-        <div class="card-body">
-          ${tagLine}
-          <h3>${escapeHtml(l.name_zh)}</h3>
-          <p class="one-liner">${escapeHtml(cardBits(l))}</p>
-          ${highHtml}
-          ${foodHtml}
-        </div>
-      </a>
-    </article>`;
-}
-
-/** LN home Featured card (.feat-card). */
+/** Home Featured card (.feat-card). */
 function featCardHTML(l) {
-  const one = (l.highlights && l.highlights[0]) || cardBits(l);
+  const one = (l.highlights && l.highlights[0]) || l.one_liner_zh || cardBits(l);
   return `
     <a class="feat-card" href="listing.html?id=${encodeURIComponent(l.id)}">
-      ${imgDivHTML(l, "img card-img")}
+      ${cardMediaHTML(l, 720, false)}
       <div class="body">
         <p class="city">${escapeHtml(l.city || "")}</p>
         <h3>${escapeHtml(l.name_zh)}</h3>
@@ -181,7 +223,7 @@ function featCardHTML(l) {
     </a>`;
 }
 
-/** LN listings directory card (.dir-card). */
+/** Listings directory card (.dir-card). */
 function dirCardHTML(l) {
   const tags = (l.tags || []).slice(0, 3);
   const tagHtml = tags.length
@@ -189,58 +231,52 @@ function dirCardHTML(l) {
     : "";
   const one =
     (l.highlights && l.highlights[0]) ||
-    (l.one_liner || l.summary || cardBits(l));
+    l.one_liner_zh ||
+    l.one_liner_en ||
+    cardBits(l);
+  const scoreHtml = l.editor_score
+    ? `<span class="score" aria-label="編輯評分 ${escapeHtml(l.editor_score)} 分">★ ${escapeHtml(Number(l.editor_score).toFixed(1))}</span>`
+    : "";
   return `
     <a class="dir-card" href="listing.html?id=${encodeURIComponent(l.id)}">
-      ${imgDivHTML(l, "img card-img")}
+      ${cardMediaHTML(l, 720, false)}
       <div class="body">
         <p class="city">${escapeHtml(l.city || "")}</p>
         <h2>${escapeHtml(l.name_zh)}</h2>
         <p class="one">${escapeHtml(one)}</p>
         ${tagHtml}
-        <p class="price">${escapeHtml(priceLabel(l.price_tier))}</p>
+        <div class="card-foot">
+          <p class="price">${escapeHtml(priceLabel(l.price_tier))}</p>
+          ${scoreHtml}
+        </div>
       </div>
     </a>`;
 }
 
-/** Fade-in card background images after cardHTML / feat / dir insert. */
+/** Bind two-step fallback on native <img> elements: thumb -> original -> local fallback. */
 function hydrateCardImages(root) {
   const scope = root && root.querySelectorAll ? root : document;
-  const reduce = prefersReducedMotion();
-  scope.querySelectorAll(".card-img[data-src], .img[data-src]").forEach((el) => {
-    const url = el.getAttribute("data-src");
-    if (!url) return;
-    if (reduce) {
-      el.style.backgroundImage = "url('" + url + "')";
-      el.classList.add("is-loaded");
-      el.removeAttribute("data-src");
-      return;
-    }
-    const img = new Image();
-    img.onload = function () {
-      el.style.backgroundImage = "url('" + url + "')";
-      el.classList.add("is-loaded");
-      el.removeAttribute("data-src");
-    };
-    img.onerror = function () {
-      el.style.backgroundImage = "url('" + FALLBACK_IMG + "')";
-      el.classList.add("is-loaded");
-      el.removeAttribute("data-src");
-    };
-    img.src = url;
+  scope.querySelectorAll("img[data-orig-src]").forEach((img) => {
+    if (img.dataset.fbBound) return;
+    img.dataset.fbBound = "1";
+    img.addEventListener("error", function () {
+      const orig = img.getAttribute("data-orig-src");
+      if (orig && img.dataset.triedOrig !== "1" && img.src !== orig) {
+        img.dataset.triedOrig = "1";
+        img.src = orig;
+      } else if (img.src !== FALLBACK_IMG) {
+        img.src = FALLBACK_IMG;
+      }
+    });
   });
 }
 
-/** Soft Lift P1: IntersectionObserver reveal; unobserve after first reveal. */
+/** Scroll reveal via IntersectionObserver; unobserves after reveal. */
 function initMotionReveal(selector) {
   const sel = selector || ".motion-reveal";
   const nodes = Array.prototype.slice.call(document.querySelectorAll(sel));
   if (!nodes.length) return;
-  if (prefersReducedMotion()) {
-    nodes.forEach((el) => el.classList.add("is-revealed"));
-    return;
-  }
-  if (typeof IntersectionObserver === "undefined") {
+  if (prefersReducedMotion() || typeof IntersectionObserver === "undefined") {
     nodes.forEach((el) => el.classList.add("is-revealed"));
     return;
   }
@@ -252,15 +288,12 @@ function initMotionReveal(selector) {
         io.unobserve(entry.target);
       });
     },
-    { threshold: 0.12, rootMargin: "0px 0px -8% 0px" }
+    { threshold: 0.08, rootMargin: "0px 0px -6% 0px" }
   );
   nodes.forEach((el) => io.observe(el));
 }
 
-/**
- * M2 chapter-nav scroll-spy (topic page).
- * Marks matching pill with .is-active + .on; scrolls active pill into view on mobile.
- */
+/** Chapter-nav scroll-spy for editorial feature pages. */
 function initChapterNavSpy(navSelector) {
   const nav = document.querySelector(navSelector || ".chapter-nav");
   if (!nav) return;
@@ -271,7 +304,7 @@ function initChapterNavSpy(navSelector) {
     .map((a) => {
       const id = (a.getAttribute("href") || "").slice(1);
       const section = id ? document.getElementById(id) : null;
-      return section ? { a: a, section: section, id: id } : null;
+      return section ? { a, section, id } : null;
     })
     .filter(Boolean);
   if (!pairs.length) return;
@@ -282,13 +315,16 @@ function initChapterNavSpy(navSelector) {
       a.classList.toggle("is-active", match);
       a.classList.toggle("on", match);
       if (match) {
+        a.setAttribute("aria-current", "location");
         try {
           a.scrollIntoView({
             inline: "nearest",
             block: "nearest",
             behavior: prefersReducedMotion() ? "auto" : "smooth",
           });
-        } catch (e) { /* ignore */ }
+        } catch (e) {}
+      } else {
+        a.removeAttribute("aria-current");
       }
     });
   }
@@ -311,13 +347,11 @@ function initChapterNavSpy(navSelector) {
         setActive(id);
       }
     },
-    { rootMargin: "-18% 0px -55% 0px", threshold: [0, 0.15, 0.35, 0.55] }
+    { rootMargin: "-20% 0px -55% 0px", threshold: [0, 0.15, 0.35, 0.55] }
   );
   pairs.forEach((p) => io.observe(p.section));
 }
 
-
-/** Soft PASS 0.93 Phase1: exact city_key match. */
 function matchesCityChip(listing, cityKey) {
   if (!cityKey) return true;
   const raw = listing && listing.city_key != null ? String(listing.city_key) : "";
@@ -333,16 +367,18 @@ function countByCityKey(listings) {
   return c;
 }
 
-/** Render city chips into container. opts: { active, counts, onSelect } — uses .chip.on (M1 no spring). */
+/** Render accessible city filter chips. */
 function renderCityChips(container, opts = {}) {
+  if (!container) return;
   const active = opts.active || "";
   const counts = opts.counts || {};
   const showCounts = !!opts.showCounts;
   container.innerHTML = CITY_CHIPS.map((c) => {
-    if (c.sep) return `<span class="chip-sep">｜</span>`;
-    const on = c.key === active ? " on" : "";
+    if (c.sep) return `<span class="chip-sep" aria-hidden="true">｜</span>`;
+    const isOn = c.key === active;
+    const on = isOn ? " on" : "";
     const n = c.key === "" ? "" : showCounts ? ` <span class="chip-n">(${counts[c.key] || 0})</span>` : "";
-    return `<button type="button" class="chip${on}" data-city="${c.key}">${c.label}${n}</button>`;
+    return `<button type="button" class="chip${on}" data-city="${c.key}" aria-pressed="${isOn ? "true" : "false"}">${c.label}${n}</button>`;
   }).join("");
   container.querySelectorAll(".chip").forEach((btn) => {
     btn.addEventListener("click", () => {
@@ -351,30 +387,60 @@ function renderCityChips(container, opts = {}) {
   });
 }
 
+/** Render editorial feature cards (used on features.html and article cross-links). */
+function renderFeatureCards(container, opts = {}) {
+  if (!container) return;
+  const exclude = opts.excludeSlug || "";
+  const prefix = opts.prefix || "";
+  const items = FEATURES_LIST.filter((f) => f.slug !== exclude);
+  container.innerHTML = items
+    .map(
+      (f) => `
+      <a class="feature-card" href="${escapeHtml(prefix + "features/" + f.slug)}">
+        <div class="card-media">
+          <picture>
+            <source srcset="${escapeHtml(prefix + f.webp)}" type="image/webp" />
+            <img src="${escapeHtml(prefix + f.image)}" alt="${escapeHtml(f.title)}" loading="lazy" decoding="async" />
+          </picture>
+        </div>
+        <div class="body">
+          <p class="meta">${escapeHtml(f.date)} · ${escapeHtml(f.location)}</p>
+          <h3>${escapeHtml(f.title)}</h3>
+          <p class="lead">${escapeHtml(f.lead)}</p>
+        </div>
+      </a>`
+    )
+    .join("");
+}
+
 function escapeHtml(s) {
-  return String(s)
+  return String(s == null ? "" : s)
     .replace(/&/g, "&amp;")
     .replace(/</g, "&lt;")
     .replace(/>/g, "&gt;")
-    .replace(/"/g, "&quot;");
+    .replace(/"/g, "&quot;")
+    .replace(/'/g, "&#39;");
 }
 
 function qs(name) {
   return new URLSearchParams(location.search).get(name);
 }
 
-/* Explicit globals for Safari / cached scopes */
+/* Explicit globals */
 window.CITY_CHIPS = CITY_CHIPS;
+window.FEATURES_LIST = FEATURES_LIST;
 window.CACHE_V = CACHE_V;
+window.FALLBACK_IMG = FALLBACK_IMG;
 window.loadListings = loadListings;
 window.withUtm = withUtm;
+window.bookingUrlWithUtm = bookingUrlWithUtm;
 window.featuredBookingUrl = featuredBookingUrl;
 window.priceLabel = priceLabel;
+window.priceSymbols = priceSymbols;
 window.stars = stars;
 window.listingImage = listingImage;
+window.toThumbUrl = toThumbUrl;
 window.nearbyFoodItems = nearbyFoodItems;
-window.priceSymbols = priceSymbols;
-window.cardHTML = cardHTML;
 window.featCardHTML = featCardHTML;
 window.dirCardHTML = dirCardHTML;
 window.prefersReducedMotion = prefersReducedMotion;
@@ -384,6 +450,7 @@ window.initChapterNavSpy = initChapterNavSpy;
 window.matchesCityChip = matchesCityChip;
 window.countByCityKey = countByCityKey;
 window.renderCityChips = renderCityChips;
+window.renderFeatureCards = renderFeatureCards;
 window.escapeHtml = escapeHtml;
 window.qs = qs;
 window.PRICE_LABELS = PRICE_LABELS;

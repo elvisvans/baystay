@@ -4,136 +4,227 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>全部住宿｜灣宿指南 BayStay</title>
-  <meta name="description" content="按城市與設施挑選住宿。圖主導目錄網格。" />
-  <link rel="stylesheet" href="assets/style.css?v=20261021b" />
+  <meta name="description" content="按城市、價位、親子友好與設施標籤篩選大灣區及亞洲度假村與酒店目錄。" />
+  <link rel="canonical" href="https://elvisvans.github.io/baystay/listings.html" />
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="灣宿指南 BayStay" />
+  <meta property="og:title" content="全部住宿｜灣宿指南 BayStay" />
+  <meta property="og:description" content="按城市、價位、親子友好與設施標籤篩選大灣區及亞洲度假村與酒店目錄。" />
+  <meta property="og:image" content="https://elvisvans.github.io/baystay/assets/hero-home.jpg" />
+  <meta property="og:url" content="https://elvisvans.github.io/baystay/listings.html" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;600;700&display=swap" />
+  <link rel="stylesheet" href="assets/style.css?v=20261203a" />
 </head>
 <body class="listings-page">
-  <!-- LN editorial v1 · design/ln-editorial-v1/02-listings · no preview banner -->
+  <a class="skip-link" href="#main">跳至主要內容</a>
 
   <header class="site-header">
     <div class="wrap inner">
       <a class="logo" href="index.html">灣宿指南 <span>BayStay</span></a>
       <nav class="nav" aria-label="主導航">
         <a href="index.html">首頁</a>
-        <a class="active" href="listings.html">全部住宿</a>
+        <a class="active" aria-current="page" href="listings.html">全部住宿</a>
+        <a href="features.html">編輯專題</a>
         <a href="partner.html">合作贊助</a>
         <a href="about.html">關於</a>
       </nav>
     </div>
   </header>
 
-  <section class="listings-hero motion-reveal" aria-label="城市探索">
+  <section class="listings-hero motion-reveal" aria-label="全部住宿介紹">
     <div class="wrap-ln">
-      <p class="chapter-kicker">CHAPTER</p>
-      <h1>城市探索</h1>
-      <p class="lead">按城市與設施挑選住宿。圖主導目錄網格，書面編輯語調，專注泳池、親子與 SPA。</p>
+      <p class="chapter-kicker">DIRECTORY</p>
+      <h1>城市探索與住宿目錄</h1>
+      <p class="lead">按城市、價位與設施挑選住宿，專注泳池、親子與 SPA 度假體驗。</p>
     </div>
   </section>
 
-  <div class="filter-bar" role="search" aria-label="篩選">
-    <div class="wrap-ln filter-inner">
-      <span class="label">城市</span>
-      <div id="city-chips" class="chips" aria-label="城市篩選" style="margin:0;display:contents"></div>
-      <span class="label" style="margin-left:0.5rem">價位</span>
-      <select id="f-price" aria-label="價位">
-        <option value="">全部價位</option>
-        <option value="1">經濟 $</option>
-        <option value="2">中檔 $$</option>
-        <option value="3">舒適 $$$</option>
-        <option value="4">豪華 $$$$</option>
-      </select>
-      <span class="label">標籤</span>
-      <select id="f-tag" aria-label="標籤">
-        <option value="">全部標籤</option>
-        <option value="泳池">泳池</option>
-        <option value="沙灘">沙灘</option>
-        <option value="SPA">SPA</option>
-        <option value="親子">親子</option>
-        <option value="早餐">早餐</option>
-        <option value="接駁">接駁</option>
-        <option value="主題">主題</option>
-      </select>
-      <label class="filter-check" style="margin-top:0">
-        <input type="checkbox" id="f-family" /> 僅親子友好
-      </label>
+  <div class="filter-bar" role="search" aria-label="篩選住宿">
+    <div class="wrap-ln filter-stack">
+      <div id="city-chips" class="chips" aria-label="城市篩選"></div>
+      <div class="filter-controls">
+        <input type="search" id="f-q" class="filter-search" placeholder="搜尋酒店名稱、城市或特色…" aria-label="搜尋關鍵字" />
+        <select id="f-price" aria-label="價位篩選">
+          <option value="">全部價位</option>
+          <option value="1">經濟 $</option>
+          <option value="2">中檔 $$</option>
+          <option value="3">舒適 $$$</option>
+          <option value="4">豪華 $$$$</option>
+          <option value="5">奢華 $$$$$</option>
+        </select>
+        <select id="f-tag" aria-label="設施標籤篩選">
+          <option value="">全部標籤</option>
+        </select>
+        <select id="f-sort" aria-label="排序方式">
+          <option value="featured">編輯推薦</option>
+          <option value="score_desc">評分由高到低</option>
+          <option value="price_asc">價位由低到高</option>
+          <option value="price_desc">價位由高到低</option>
+        </select>
+        <label class="filter-check">
+          <input type="checkbox" id="f-family" /> 僅親子友好
+        </label>
+        <button type="button" id="f-reset" class="filter-reset" hidden>重設篩選</button>
+      </div>
     </div>
   </div>
 
-  <main class="wrap-ln">
-    <p class="results-meta" id="count">載入中…</p>
+  <main id="main" class="wrap-ln">
+    <div class="results-meta">
+      <span id="count">載入中…</span>
+    </div>
     <div id="list" class="dir-grid" aria-label="住宿列表"><p class="empty">載入中…</p></div>
+    <div class="load-more-wrap" id="load-more-wrap" hidden>
+      <button type="button" id="btn-load-more" class="btn-ghost">載入更多住宿</button>
+    </div>
   </main>
 
   <footer class="site-footer">
     <div class="wrap inner">
       <span>© BayStay 灣宿指南</span>
-      <span class="credit">圖片：Commons／各物業 · 見 <a href="about.html">about</a></span>
+      <span class="credit">圖片：Wikimedia Commons／各物業 · <a href="features.html">編輯專題</a> · <a href="about.html">關於</a> · <a href="partner.html">合作</a></span>
     </div>
   </footer>
 
-  <script src="assets/common.js?v=20261021b"></script>
+  <script src="assets/common.js?v=20261203a"></script>
   <script>
-    if (typeof initMotionReveal === "function") initMotionReveal(".listings-hero.motion-reveal");
+    initMotionReveal(".listings-hero.motion-reveal");
 
+    const PAGE_SIZE = 24;
     let all = [];
+    let filtered = [];
+    let shownCount = PAGE_SIZE;
     let cityKey = "";
     let cityCounts = {};
-    let listingsRevealDone = false; // M3: first-load only
+
+    const qInput = document.getElementById("f-q");
+    const priceSelect = document.getElementById("f-price");
+    const tagSelect = document.getElementById("f-tag");
+    const sortSelect = document.getElementById("f-sort");
+    const familyCheck = document.getElementById("f-family");
+    const resetBtn = document.getElementById("f-reset");
+    const countEl = document.getElementById("count");
+    const listEl = document.getElementById("list");
+    const loadMoreWrap = document.getElementById("load-more-wrap");
+    const loadMoreBtn = document.getElementById("btn-load-more");
+
+    function populateTags(listings, selectedTag) {
+      const freq = {};
+      listings.forEach((l) => {
+        (l.tags || []).forEach((t) => {
+          freq[t] = (freq[t] || 0) + 1;
+        });
+      });
+      const sortedTags = Object.keys(freq)
+        .filter((t) => freq[t] >= 2)
+        .sort((a, b) => freq[b] - freq[a] || a.localeCompare(b, "zh-Hant"));
+
+      tagSelect.innerHTML =
+        '<option value="">全部標籤</option>' +
+        sortedTags
+          .map((t) => `<option value="${escapeHtml(t)}">${escapeHtml(t)} (${freq[t]})</option>`)
+          .join("");
+
+      if (selectedTag) tagSelect.value = selectedTag;
+    }
+
+    function syncUrl() {
+      const p = new URLSearchParams();
+      if (cityKey) p.set("city", cityKey);
+      if (qInput.value.trim()) p.set("q", qInput.value.trim());
+      if (priceSelect.value) p.set("price", priceSelect.value);
+      if (tagSelect.value) p.set("tag", tagSelect.value);
+      if (familyCheck.checked) p.set("family", "1");
+      if (sortSelect.value && sortSelect.value !== "featured") p.set("sort", sortSelect.value);
+      const next = p.toString() ? "?" + p.toString() : location.pathname;
+      try {
+        history.replaceState(null, "", next);
+      } catch (e) {}
+    }
+
+    function renderSlice(append) {
+      const total = filtered.length;
+      if (!total) {
+        countEl.innerHTML = "顯示 <strong>0</strong> 間住宿";
+        listEl.innerHTML = '<p class="empty">沒有符合條件的住宿，請調整或重設篩選條件</p>';
+        loadMoreWrap.hidden = true;
+        return;
+      }
+
+      const sliceEnd = Math.min(shownCount, total);
+      countEl.innerHTML =
+        "顯示 <strong>" + sliceEnd + "</strong> / " + total + " 間住宿";
+
+      if (append) {
+        const start = Math.max(0, sliceEnd - PAGE_SIZE);
+        const frag = document.createElement("div");
+        frag.innerHTML = filtered.slice(start, sliceEnd).map(dirCardHTML).join("");
+        while (frag.firstElementChild) listEl.appendChild(frag.firstElementChild);
+      } else {
+        listEl.innerHTML = filtered.slice(0, sliceEnd).map(dirCardHTML).join("");
+      }
+      hydrateCardImages(listEl);
+
+      if (sliceEnd < total) {
+        loadMoreWrap.hidden = false;
+        loadMoreBtn.textContent = "載入更多（尚餘 " + (total - sliceEnd) + " 間）";
+      } else {
+        loadMoreWrap.hidden = true;
+      }
+    }
 
     function applyFilters() {
-      const price = document.getElementById("f-price").value;
-      const tag = document.getElementById("f-tag").value;
-      const family = document.getElementById("f-family").checked;
+      const q = qInput.value.trim().toLowerCase();
+      const price = priceSelect.value;
+      const tag = tagSelect.value;
+      const family = familyCheck.checked;
+      const sort = sortSelect.value;
 
       let rows = all.slice();
       if (cityKey) rows = rows.filter((l) => matchesCityChip(l, cityKey));
       if (price) rows = rows.filter((l) => String(l.price_tier) === price);
       if (tag) rows = rows.filter((l) => (l.tags || []).includes(tag));
       if (family) rows = rows.filter((l) => l.family_friendly);
-
-      rows.sort(
-        (a, b) =>
-          (b.featured ? 1 : 0) - (a.featured ? 1 : 0) ||
-          (b.editor_score || 0) - (a.editor_score || 0)
-      );
-
-      document.getElementById("count").innerHTML =
-        "顯示 <strong>" + rows.length + "</strong> 間住宿";
-
-      const list = document.getElementById("list");
-      if (!rows.length) {
-        list.innerHTML =
-          cityKey === "guangzhou"
-            ? '<p class="empty">廣州尚無上架住宿，敬請期待</p>'
-            : '<p class="empty">沒有符合條件的住宿，請調整篩選</p>';
-        return;
-      }
-
-      const htmlFn = typeof dirCardHTML === "function" ? dirCardHTML : cardHTML;
-      list.innerHTML = rows.map(htmlFn).join("");
-      if (typeof hydrateCardImages === "function") hydrateCardImages(list);
-
-      // M3: first-load reveal only; filter re-render must NOT re-play
-      if (!listingsRevealDone) {
-        listingsRevealDone = true;
-        if (typeof prefersReducedMotion === "function" && !prefersReducedMotion()) {
-          const cards = list.querySelectorAll(".dir-card");
-          cards.forEach(function (card, i) {
-            if (i < 6) {
-              card.classList.add("motion-reveal");
-              card.style.transitionDelay = Math.min(i, 5) * 80 + "ms";
-            } else {
-              card.classList.add("is-revealed");
-            }
-          });
-          if (typeof initMotionReveal === "function") initMotionReveal("#list .motion-reveal");
-        }
-      } else {
-        list.querySelectorAll(".dir-card").forEach(function (card) {
-          card.classList.add("is-revealed");
-          card.classList.remove("motion-reveal");
+      if (q) {
+        rows = rows.filter((l) => {
+          const hay = [
+            l.name_zh,
+            l.name_en,
+            l.city,
+            l.one_liner_zh,
+            l.one_liner_en,
+            (l.tags || []).join(" "),
+            (l.highlights || []).join(" "),
+          ]
+            .join(" ")
+            .toLowerCase();
+          return hay.includes(q);
         });
       }
+
+      if (sort === "score_desc") {
+        rows.sort((a, b) => (b.editor_score || 0) - (a.editor_score || 0));
+      } else if (sort === "price_asc") {
+        rows.sort((a, b) => (a.price_tier || 9) - (b.price_tier || 9) || (b.editor_score || 0) - (a.editor_score || 0));
+      } else if (sort === "price_desc") {
+        rows.sort((a, b) => (b.price_tier || 0) - (a.price_tier || 0) || (b.editor_score || 0) - (a.editor_score || 0));
+      } else {
+        rows.sort(
+          (a, b) =>
+            (b.featured ? 1 : 0) - (a.featured ? 1 : 0) ||
+            (b.editor_score || 0) - (a.editor_score || 0)
+        );
+      }
+
+      filtered = rows;
+      shownCount = PAGE_SIZE;
+      resetBtn.hidden = !(cityKey || q || price || tag || family || sort !== "featured");
+      syncUrl();
+      renderSlice(false);
     }
 
     function paintChips() {
@@ -144,28 +235,61 @@
         onSelect: function (k) {
           cityKey = k;
           paintChips();
-          applyFilters(); // 0ms — sync, no setTimeout
+          applyFilters();
         },
       });
     }
 
-    ["f-price", "f-tag", "f-family"].forEach(function (id) {
-      document.getElementById(id).addEventListener("change", applyFilters);
+    let searchTimer = null;
+    qInput.addEventListener("input", function () {
+      clearTimeout(searchTimer);
+      searchTimer = setTimeout(applyFilters, 160);
+    });
+    [priceSelect, tagSelect, sortSelect, familyCheck].forEach((el) =>
+      el.addEventListener("change", applyFilters)
+    );
+    resetBtn.addEventListener("click", function () {
+      cityKey = "";
+      qInput.value = "";
+      priceSelect.value = "";
+      tagSelect.value = "";
+      sortSelect.value = "featured";
+      familyCheck.checked = false;
+      paintChips();
+      applyFilters();
+    });
+    loadMoreBtn.addEventListener("click", function () {
+      shownCount += PAGE_SIZE;
+      renderSlice(true);
     });
 
-    const qCity = qs("city");
-    if (qCity) cityKey = qCity;
+    // Hydrate initial filter state from URL query string
+    const initCity = qs("city") || "";
+    const initQ = qs("q") || "";
+    const initPrice = qs("price") || "";
+    const initTag = qs("tag") || "";
+    const initFamily = qs("family") === "1";
+    const initSort = qs("sort") || "featured";
+
+    cityKey = initCity;
+    qInput.value = initQ;
+    priceSelect.value = initPrice;
+    familyCheck.checked = initFamily;
+    if (["featured", "score_desc", "price_asc", "price_desc"].includes(initSort)) {
+      sortSelect.value = initSort;
+    }
 
     loadListings()
       .then(function (data) {
         all = data.listings;
-        cityCounts = (typeof countByCityKey === "function" ? countByCityKey : window.countByCityKey)(data.listings);
+        cityCounts = countByCityKey(all);
+        populateTags(all, initTag);
         paintChips();
         applyFilters();
       })
       .catch(function (e) {
-        document.getElementById("list").innerHTML =
-          '<p class="error">' + escapeHtml(e.message) + "</p>";
+        countEl.textContent = "載入失敗";
+        listEl.innerHTML = '<p class="error">' + escapeHtml(e.message) + "</p>";
       });
   </script>
 </body>

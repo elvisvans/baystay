@@ -4,53 +4,90 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>住宿詳情｜灣宿指南 BayStay</title>
-  <link rel="stylesheet" href="assets/style.css?v=20261021b" />
+  <meta name="description" content="查看灣宿指南收錄的酒店與度假村介紹、編輯評分、親子與泳池亮點、附近美食與官網預訂連結。" />
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="灣宿指南 BayStay" />
+  <meta property="og:title" content="住宿詳情｜灣宿指南 BayStay" />
+  <meta property="og:description" content="查看酒店與度假村介紹、編輯評分、設施亮點與官網預訂連結。" />
+  <meta property="og:image" content="https://elvisvans.github.io/baystay/assets/hero-home.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;600;700&display=swap" />
+  <link rel="stylesheet" href="assets/style.css?v=20261203a" />
 </head>
 <body>
+  <a class="skip-link" href="#main">跳至主要內容</a>
+
   <header class="site-header">
     <div class="wrap inner">
       <a class="logo" href="index.html">灣宿指南 <span>BayStay</span></a>
-      <nav class="nav">
+      <nav class="nav" aria-label="主導航">
         <a href="index.html">首頁</a>
         <a href="listings.html">全部住宿</a>
+        <a href="features.html">編輯專題</a>
         <a href="partner.html">合作贊助</a>
         <a href="about.html">關於</a>
       </nav>
     </div>
   </header>
 
-  <main class="section wrap">
-    <p style="margin-top:0"><a href="listings.html">← 返回列表</a></p>
+  <main id="main" class="section wrap">
+    <p style="margin-top:0"><a id="back-link" href="listings.html">← 返回列表</a></p>
     <div id="detail"><p class="empty">載入中…</p></div>
+    <section id="related-section" class="related-stays" hidden aria-label="同城市其他推薦">
+      <h2>同城市其他推薦</h2>
+      <div id="related-grid" class="feat-grid"></div>
+    </section>
   </main>
 
   <footer class="site-footer">
     <div class="wrap inner">
       <span>© BayStay 灣宿指南</span>
-      <span class="credit">圖片：Commons／各物業 · 見 <a href="about.html">about</a></span>
+      <span class="credit">圖片：Wikimedia Commons／各物業 · <a href="features.html">編輯專題</a> · <a href="about.html">關於</a> · <a href="partner.html">合作</a></span>
     </div>
   </footer>
 
-  <script src="assets/common.js?v=20261021b"></script>
+  <script src="assets/common.js?v=20261203a"></script>
   <script>
+    // Preserve previous listings filter state when navigating back
+    const backLink = document.getElementById("back-link");
+    if (document.referrer && document.referrer.includes("listings.html")) {
+      backLink.href = document.referrer;
+    }
+
     const id = qs("id");
+    const detailEl = document.getElementById("detail");
+
     if (!id) {
-      document.getElementById("detail").innerHTML =
-        '<p class="error">缺少 id 參數。請從 <a href="listings.html">列表</a> 進入。</p>';
+      detailEl.innerHTML =
+        '<p class="error">缺少住宿 id 參數。請從 <a href="listings.html">全部住宿列表</a> 進入。</p>';
     } else {
       loadListings()
         .then(({ listings }) => {
           const l = listings.find((x) => x.id === id);
           if (!l) {
-            document.getElementById("detail").innerHTML =
-              '<p class="error">找不到此住宿。請返回 <a href="listings.html">列表</a>。</p>';
+            detailEl.innerHTML =
+              '<p class="error">找不到此住宿，可能已下架或網址有誤。請返回 <a href="listings.html">全部住宿列表</a>。</p>';
             return;
           }
-          document.title = `${l.name_zh}｜灣宿指南`;
+
+          document.title = `${l.name_zh}｜灣宿指南 BayStay`;
+          const metaDesc = document.querySelector('meta[name="description"]');
+          if (metaDesc && l.one_liner_zh) {
+            metaDesc.setAttribute("content", `${l.name_zh}（${l.city}）：${l.one_liner_zh}`);
+          }
+
+          if (!document.referrer || !document.referrer.includes("listings.html")) {
+            if (l.city_key) backLink.href = "listings.html?city=" + encodeURIComponent(l.city_key);
+          }
+
           const tags = (l.tags || []).map((t) => `<span class="badge">${escapeHtml(t)}</span>`).join("");
           const occasions = (l.occasion || []).map(escapeHtml).join("、");
-          const img = listingImage(l);
-          const highlights = (l.highlights || []).filter(Boolean).slice(0, 3);
+          const origImg = listingImage(l);
+          const heroImg = toThumbUrl(origImg, 1200);
+          const highlights = (l.highlights || []).filter(Boolean).slice(0, 4);
           const foods = nearbyFoodItems(l);
           const foodHtml = foods.length
             ? `<p class="detail-food"><strong>附近推薦美食</strong> ${foods.map(escapeHtml).join(" · ")}</p>`
@@ -58,40 +95,77 @@
           const highlightsHtml = highlights.length
             ? `<ul class="highlights">${highlights.map((h) => `<li>${escapeHtml(h)}</li>`).join("")}</ul>`
             : "";
-          document.getElementById("detail").innerHTML = `
+
+          const primaryUrl = bookingUrlWithUtm(l);
+          const fallbackUrl = l.booking_url_fallback && String(l.booking_url_fallback).trim();
+          const ctaHtml = primaryUrl
+            ? `<div class="booking-cta-stack">
+                <a class="btn-primary" href="${escapeHtml(primaryUrl)}" rel="noopener noreferrer" target="_blank">查房價／前往官網預訂 ↗</a>
+                ${fallbackUrl ? `<a class="booking-fallback-link" href="${escapeHtml(fallbackUrl)}" rel="noopener noreferrer" target="_blank">備用訂房連結</a>` : ""}
+              </div>`
+            : "";
+
+          detailEl.innerHTML = `
             <article class="detail">
-              <div class="detail-hero" style="background-image:url('${escapeHtml(img)}')" role="img" aria-label="${escapeHtml(l.name_zh)}"></div>
+              <div class="detail-hero">
+                <img src="${escapeHtml(heroImg)}" data-orig-src="${escapeHtml(origImg)}" alt="${escapeHtml(l.name_zh)}" loading="eager" decoding="async" />
+              </div>
               <div class="detail-body">
                 <div class="badge-row">
-                  ${l.featured ? '<span class="badge featured">精選</span>' : ""}
-                  <span class="badge tier">${priceLabel(l.price_tier)}</span>
+                  ${l.featured ? '<span class="badge featured">編輯精選</span>' : ""}
+                  <span class="badge tier">${escapeHtml(priceLabel(l.price_tier))}</span>
                   ${l.family_friendly ? '<span class="badge">親子友好</span>' : ""}
-                  
                 </div>
                 <h1>${escapeHtml(l.name_zh)}</h1>
-                <div class="en">${escapeHtml(l.name_en || "")}</div>
+                ${l.name_en ? `<div class="en">${escapeHtml(l.name_en)}</div>` : ""}
                 <p>${escapeHtml(l.one_liner_zh || "")}</p>
-                <p class="en">${escapeHtml(l.one_liner_en || "")}</p>
+                ${l.one_liner_en ? `<p class="en">${escapeHtml(l.one_liner_en)}</p>` : ""}
                 ${highlightsHtml}
                 ${foodHtml}
                 <dl>
-                  <dt>地區</dt><dd>${REGION_LABELS[l.region] || l.region} · ${escapeHtml(l.city)}（${COUNTRY_LABELS[l.country] || l.country}）</dd>
-                  <dt>編輯評分</dt><dd>${stars(l.editor_score)} ${l.editor_score}/5</dd>
-                  <dt>場合</dt><dd>${occasions || "—"}</dd>
-                  <dt>標籤</dt><dd><div class="badge-row">${tags}</div></dd>
+                  <dt>地區</dt><dd>${escapeHtml(REGION_LABELS[l.region] || l.region)} · ${escapeHtml(l.city)}（${escapeHtml(COUNTRY_LABELS[l.country] || l.country)}）</dd>
+                  <dt>編輯評分</dt><dd>${stars(l.editor_score)} ${escapeHtml(l.editor_score)}/5</dd>
+                  <dt>適合場合</dt><dd>${occasions || "—"}</dd>
+                  <dt>設施標籤</dt><dd><div class="badge-row">${tags || "—"}</div></dd>
                 </dl>
-                <div class="booking-cta-stack">
-                  <a class="btn btn-primary" href="${escapeHtml(featuredBookingUrl(l) || l.booking_url || '')}" rel="noopener noreferrer" target="_blank">查房價／預訂（外部連結）</a>
-                  ${l.booking_url_fallback && String(l.booking_url_fallback).trim()
-                    ? `<a class="booking-fallback-link" href="${escapeHtml(String(l.booking_url_fallback).trim())}" rel="noopener noreferrer" target="_blank">備用訂房</a>`
-                    : ""}
-                </div>
+                ${ctaHtml}
               </div>
             </article>`;
+
+          hydrateCardImages(detailEl);
+
+          // Structured data (JSON-LD Hotel)
+          const ld = {
+            "@context": "https://schema.org",
+            "@type": "Hotel",
+            name: l.name_zh,
+            alternateName: l.name_en || undefined,
+            description: l.one_liner_zh || undefined,
+            image: origImg,
+            url: location.href,
+            priceRange: priceSymbols(l.price_tier),
+            address: { "@type": "PostalAddress", addressLocality: l.city, addressCountry: l.country },
+          };
+          const ldScript = document.createElement("script");
+          ldScript.type = "application/ld+json";
+          ldScript.textContent = JSON.stringify(ld);
+          document.head.appendChild(ldScript);
+
+          // Related stays in same city
+          const related = listings
+            .filter((x) => x.id !== l.id && x.city_key === l.city_key)
+            .sort((a, b) => (b.featured ? 1 : 0) - (a.featured ? 1 : 0) || (b.editor_score || 0) - (a.editor_score || 0))
+            .slice(0, 3);
+          if (related.length) {
+            const relSec = document.getElementById("related-section");
+            const relGrid = document.getElementById("related-grid");
+            relGrid.innerHTML = related.map(featCardHTML).join("");
+            hydrateCardImages(relGrid);
+            relSec.hidden = false;
+          }
         })
         .catch((e) => {
-          document.getElementById("detail").innerHTML =
-            `<p class="error">${escapeHtml(e.message)}</p>`;
+          detailEl.innerHTML = `<p class="error">${escapeHtml(e.message)}</p>`;
         });
     }
   </script>

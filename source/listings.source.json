@@ -6,9 +6,9 @@
     "tagline_en": "GBA-first resort & hotel picks across Asia",
     "locale_primary": "zh-Hant",
     "non_gaming_only": false,
-    "updated": "2026-10-20",
-    "draft_note": "published snapshot daily20-20261020 Soft PASS; CACHE 20261020a; th-08 absent",
-    "listing_count": 164
+    "updated": "2026-10-21",
+    "draft_note": "source main sync CACHE 20261021b; live published 167 + workspace drafts; th-08 draft",
+    "listing_count": 219
   },
   "listings": [
     {
@@ -807,12 +807,12 @@
       ],
       "nearby_food": [
         {
-          "name": "點心",
-          "note": "飲茶推車或任點"
+          "name": "邁考海濱泰式海鮮",
+          "note": "沙灘周邊現烤海鮮與冬蔭功"
         },
         {
-          "name": "雞蛋仔",
-          "note": "街頭小食"
+          "name": "普吉老城福建麵",
+          "note": "車程可嚐在地特色麵食"
         }
       ],
       "booking_url_fallback": ""
@@ -835,7 +835,7 @@
       "one_liner_zh": "攀牙灣石灰岩海景，隱世島嶼度假",
       "one_liner_en": "Phang Nga limestone bay hideaway on Yao Noi",
       "booking_url": "https://www.sixsenses.com/en/hotels-resorts/asia-the-pacific/thailand/yao-noi/",
-      "cover_image": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Crab_sand_balls%2C_Koh_Yao_Noi%2C_Phang_Nga_Bay%2C_Thailand.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "cover_image": "https://cdn.audleytravel.com/2000/1429/79/16021302-six-senses-yao-noi--ocean-panorama-pool-villa.jpg",
       "featured": false,
       "non_gaming": true,
       "editor_score": 4.9,
@@ -846,7 +846,7 @@
       "status": "published",
       "source": "official_web",
       "city_key": "phuket",
-      "image_url": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Crab_sand_balls%2C_Koh_Yao_Noi%2C_Phang_Nga_Bay%2C_Thailand.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "image_url": "https://cdn.audleytravel.com/2000/1429/79/16021302-six-senses-yao-noi--ocean-panorama-pool-villa.jpg",
       "highlights": [
         "島嶼",
         "泳池別墅",
@@ -854,12 +854,12 @@
       ],
       "nearby_food": [
         {
-          "name": "蘭芳園絲襪奶茶",
-          "note": "中環經典（視區域）"
+          "name": "攀牙灣漁村海鮮",
+          "note": "島上小館現撈海產與泰式咖哩"
         },
         {
-          "name": "點心／燒臘",
-          "note": "午餐方便"
+          "name": "度假村海景泰菜",
+          "note": "面海品嚐南部泰式風味"
         }
       ],
       "booking_url_fallback": ""
@@ -901,12 +901,12 @@
       ],
       "nearby_food": [
         {
-          "name": "茶餐廳豬扒飯",
-          "note": "港式常餐，附近街坊店多"
+          "name": "邦濤／拉揚海灘海鮮餐館",
+          "note": "日落沙灘泰菜與烤魚"
         },
         {
-          "name": "雲吞麵",
-          "note": "港式麵店經典"
+          "name": "普吉在地泰式炒河粉",
+          "note": "周邊小館輕鬆開胃"
         }
       ],
       "booking_url_fallback": ""
@@ -947,12 +947,12 @@
       ],
       "nearby_food": [
         {
-          "name": "點心",
-          "note": "飲茶推車或任點"
+          "name": "卡倫海灘泰式海鮮",
+          "note": "步行可達沙灘泰菜與芒果糯米飯"
         },
         {
-          "name": "雞蛋仔",
-          "note": "街頭小食"
+          "name": "卡倫夜市小食",
+          "note": "串燒與泰式奶茶"
         }
       ],
       "booking_url_fallback": ""
@@ -994,12 +994,12 @@
       ],
       "nearby_food": [
         {
-          "name": "蘭芳園絲襪奶茶",
-          "note": "中環經典（視區域）"
+          "name": "華欣夜市炭烤海鮮",
+          "note": "大頭蝦與泰式炒空心菜"
         },
         {
-          "name": "點心／燒臘",
-          "note": "午餐方便"
+          "name": "哲阿姨芒果糯米飯",
+          "note": "華欣市區人氣甜點"
         }
       ],
       "booking_url_fallback": "https://www.centarahotelsresorts.com/centaragrand/CHBR/contact"
@@ -1041,12 +1041,12 @@
       ],
       "nearby_food": [
         {
-          "name": "茶餐廳豬扒飯",
-          "note": "港式常餐，附近街坊店多"
+          "name": "嵐山湯豆腐料理",
+          "note": "京都傳統豆腐懷石與精進料理"
         },
         {
-          "name": "雲吞麵",
-          "note": "港式麵店經典"
+          "name": "嵐山抹茶甜點與蕎麥麵",
+          "note": "渡月橋周邊散步輕食"
         }
       ],
       "booking_url_fallback": ""
@@ -1087,12 +1087,12 @@
       ],
       "nearby_food": [
         {
-          "name": "點心",
-          "note": "飲茶推車或任點"
+          "name": "北海道湯咖哩與成吉思汗烤肉",
+          "note": "滑雪後暖身必吃十勝風味"
         },
         {
-          "name": "雞蛋仔",
-          "note": "街頭小食"
+          "name": "十勝乳製品與霜淇淋",
+          "note": "道產鮮奶甜品"
         }
       ],
       "booking_url_fallback": ""
@@ -1115,7 +1115,7 @@
       "one_liner_zh": "六本木高空麗思，城市度假視角",
       "one_liner_en": "Roppongi Ritz-Carlton skyline city retreat",
       "booking_url": "https://www.ritzcarlton.com/en/hotels/tyorz-the-ritz-carlton-tokyo/overview/",
-      "cover_image": "https://upload.wikimedia.org/wikipedia/commons/0/01/Ritz_Carlton_Midtown_Tower_1F_entrance.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "cover_image": "https://upload.wikimedia.org/wikipedia/commons/2/21/MidTown_Tower_%284071850814%29.jpg",
       "featured": false,
       "non_gaming": true,
       "editor_score": 4.7,
@@ -1126,7 +1126,7 @@
       "status": "published",
       "source": "official_web",
       "city_key": "tokyo",
-      "image_url": "https://upload.wikimedia.org/wikipedia/commons/0/01/Ritz_Carlton_Midtown_Tower_1F_entrance.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/2/21/MidTown_Tower_%284071850814%29.jpg",
       "highlights": [
         "SPA 放鬆",
         "早餐豐富",
@@ -1180,12 +1180,12 @@
       ],
       "nearby_food": [
         {
-          "name": "茶餐廳豬扒飯",
-          "note": "港式常餐，附近街坊店多"
+          "name": "信州手打蕎麥麵",
+          "note": "輕井澤經典清香麵食"
         },
         {
-          "name": "雲吞麵",
-          "note": "港式麵店經典"
+          "name": "榆樹街小鎮麵包與咖啡",
+          "note": "星野區內人氣烘焙與輕食"
         }
       ],
       "booking_url_fallback": ""
@@ -1208,7 +1208,7 @@
       "one_liner_zh": "恩納海岸 Halekulani，沖繩高端海景",
       "one_liner_en": "Onna Coast Halekulani beach luxury",
       "booking_url": "https://www.halekulani.com/okinawa/",
-      "cover_image": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Chatan_Sunset_Beach_and_Vessel_Hotel_Campana_Okinawa_2.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "cover_image": "https://www.okinawa.halekulani.com/lang_module2/images/home/img_main03-pc.jpg",
       "featured": false,
       "non_gaming": true,
       "editor_score": 4.8,
@@ -1219,7 +1219,7 @@
       "status": "published",
       "source": "official_web",
       "city_key": "okinawa",
-      "image_url": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Chatan_Sunset_Beach_and_Vessel_Hotel_Campana_Okinawa_2.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "image_url": "https://www.okinawa.halekulani.com/lang_module2/images/home/img_main03-pc.jpg",
       "highlights": [
         "臨近沙灘",
         "室外泳池",
@@ -1227,12 +1227,12 @@
       ],
       "nearby_food": [
         {
-          "name": "點心",
-          "note": "飲茶推車或任點"
+          "name": "阿古豬涮涮鍋",
+          "note": "恩納村必嚐沖繩在地豚肉"
         },
         {
-          "name": "雞蛋仔",
-          "note": "街頭小食"
+          "name": "海葡萄與沖繩麵",
+          "note": "海濱食堂經典套餐"
         }
       ],
       "booking_url_fallback": ""
@@ -1399,7 +1399,7 @@
       "one_liner_zh": "海雲台柏悅，釜山海岸線景觀",
       "one_liner_en": "Haeundae Park Hyatt on the Busan coast",
       "booking_url": "https://www.hyatt.com/park-hyatt/en-US/pusph-park-hyatt-busan",
-      "cover_image": "https://upload.wikimedia.org/wikipedia/commons/b/b9/View_from_Igidae.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "cover_image": "https://www.guardianglass.com/content/dam/guardianindustriesholdings/project/apac/45803_Project_NP50_KR_Busan_Park%20Hyatt%20Busan.jpg",
       "featured": false,
       "non_gaming": true,
       "editor_score": 4.6,
@@ -1410,7 +1410,7 @@
       "status": "published",
       "source": "official_web",
       "city_key": "busan",
-      "image_url": "https://upload.wikimedia.org/wikipedia/commons/b/b9/View_from_Igidae.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "image_url": "https://www.guardianglass.com/content/dam/guardianindustriesholdings/project/apac/45803_Project_NP50_KR_Busan_Park%20Hyatt%20Busan.jpg",
       "highlights": [
         "海景客房",
         "SPA 放鬆",
@@ -1418,12 +1418,12 @@
       ],
       "nearby_food": [
         {
-          "name": "蘭芳園絲襪奶茶",
-          "note": "中環經典（視區域）"
+          "name": "海雲台豬肉湯飯",
+          "note": "釜山代表性暖胃湯飯"
         },
         {
-          "name": "點心／燒臘",
-          "note": "午餐方便"
+          "name": "海雲台烤貝與生魚片",
+          "note": "海濱市場新鮮海味"
         }
       ],
       "booking_url_fallback": ""
@@ -1464,12 +1464,12 @@
       ],
       "nearby_food": [
         {
-          "name": "茶餐廳豬扒飯",
-          "note": "港式常餐，附近街坊店多"
+          "name": "平昌韓牛燒烤",
+          "note": "江原道知名橫城／大關嶺韓牛"
         },
         {
-          "name": "雲吞麵",
-          "note": "港式麵店經典"
+          "name": "江原道蕎麥冷麵與馬鈴薯煎餅",
+          "note": "山區特色鄉土料理"
         }
       ],
       "booking_url_fallback": ""
@@ -1511,12 +1511,12 @@
       ],
       "nearby_food": [
         {
-          "name": "點心",
-          "note": "飲茶推車或任點"
+          "name": "瑤艾島海濱海鮮",
+          "note": "清幽漁村風味泰菜"
         },
         {
-          "name": "雞蛋仔",
-          "note": "街頭小食"
+          "name": "泰南黃咖哩與烤雞",
+          "note": "海島必點家常口味"
         }
       ],
       "booking_url_fallback": ""
@@ -2391,7 +2391,7 @@
       ],
       "cover_image": "https://cache.marriott.com/content/dam/marriott-renditions/SZXSF/szxsf-exterior-7138-hor-wide.jpg",
       "image_url": "https://cache.marriott.com/content/dam/marriott-renditions/SZXSF/szxsf-exterior-7138-hor-wide.jpg",
-      "status": "published",
+      "status": "draft",
       "source": "official_web",
       "non_gaming": true,
       "nearby_food": [
@@ -2404,7 +2404,8 @@
           "note": "粵式早餐／宵夜"
         }
       ],
-      "booking_url_fallback": ""
+      "booking_url_fallback": "",
+      "draft_reason": "duplicate of bs-sz-04"
     },
     {
       "id": "bs-hk-05",
@@ -3220,8 +3221,8 @@
         "泳池",
         "渡輪方便"
       ],
-      "cover_image": "https://upload.wikimedia.org/wikipedia/commons/4/47/Beautiful_Shangri_La_Hotel%2C_Bangkok_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "image_url": "https://upload.wikimedia.org/wikipedia/commons/4/47/Beautiful_Shangri_La_Hotel%2C_Bangkok_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "cover_image": "https://upload.wikimedia.org/wikipedia/commons/8/8c/ShangriaLa.JPG",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/8/8c/ShangriaLa.JPG",
       "status": "published",
       "source": "official_web",
       "non_gaming": true,
@@ -3788,7 +3789,7 @@
     },
     {
       "id": "bs-mo-22",
-      "name_zh": "澳門勵宮酒店",
+      "name_zh": "澳門葡京酒店",
       "name_en": "Lisboa Hotel Macau",
       "region": "gba",
       "city": "澳門半島",
@@ -3985,7 +3986,7 @@
       ],
       "one_liner_zh": "深圳灣萬豪商旅度假",
       "one_liner_en": "Marriott at Shenzhen Bay",
-      "booking_url": "https://www.marriott.com/",
+      "booking_url": "https://www.marriott.com/hotels/travel/szxwt-shenzhen-marriott-hotel-nanshan/",
       "featured": false,
       "editor_score": 4.2,
       "occasion": [
@@ -3997,8 +3998,8 @@
         "泳池",
         "南山方便"
       ],
-      "cover_image": "https://upload.wikimedia.org/wikipedia/commons/9/91/SZ_%E6%B7%B1%E5%9C%B3_Shenzhen_%E5%8D%97%E5%B1%B1%E5%8D%80_Nanshan_%E6%B7%B1%E5%9C%B3%E7%81%A3_Shenzhen_Bay_MixC_mall_pop-up_shop_YSL_Yves_Saint_Laurent_Lovenude_Beauty_Hotel_evening_May_2026_N13P_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "image_url": "https://upload.wikimedia.org/wikipedia/commons/9/91/SZ_%E6%B7%B1%E5%9C%B3_Shenzhen_%E5%8D%97%E5%B1%B1%E5%8D%80_Nanshan_%E6%B7%B1%E5%9C%B3%E7%81%A3_Shenzhen_Bay_MixC_mall_pop-up_shop_YSL_Yves_Saint_Laurent_Lovenude_Beauty_Hotel_evening_May_2026_N13P_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "cover_image": "",
+      "image_url": "",
       "status": "published",
       "source": "official_web",
       "non_gaming": true,
@@ -4031,7 +4032,7 @@
       ],
       "one_liner_zh": "南山喜來登購物商圈住宿",
       "one_liner_en": "Sheraton in Nanshan shopping area",
-      "booking_url": "https://www.marriott.com/",
+      "booking_url": "https://www.marriott.com/en-us/hotels/szxsn-sheraton-shenzhen-nanshan/overview/",
       "featured": false,
       "editor_score": 4.1,
       "occasion": [
@@ -4319,8 +4320,8 @@
         "親子泳池",
         "度假SPA"
       ],
-      "cover_image": "https://upload.wikimedia.org/wikipedia/commons/d/d7/%E7%B4%85%E6%A8%93%E5%A4%A2%28%E4%BA%8C%E5%8D%81%E4%B8%80%29.djvu?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "image_url": "https://upload.wikimedia.org/wikipedia/commons/d/d7/%E7%B4%85%E6%A8%93%E5%A4%A2%28%E4%BA%8C%E5%8D%81%E4%B8%80%29.djvu?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "cover_image": "",
+      "image_url": "",
       "status": "published",
       "source": "official_web",
       "non_gaming": true,
@@ -4399,7 +4400,7 @@
       ],
       "one_liner_zh": "御堂筋地標設計酒店",
       "one_liner_en": "Iconic design hotel on Midosuji",
-      "booking_url": "https://www.royalparkhotels.co.jp/",
+      "booking_url": "https://www.royalparkhotels.co.jp/ic/osakamidosuji/",
       "featured": false,
       "editor_score": 4.2,
       "occasion": [
@@ -6588,7 +6589,7 @@
     },
     {
       "id": "bs-mo-37",
-      "name_zh": "澳門勵庭都喜酒店",
+      "name_zh": "澳門勵宮酒店",
       "name_en": "Legend Palace Hotel Macau",
       "region": "gba",
       "city": "澳門半島",
@@ -6636,7 +6637,7 @@
     },
     {
       "id": "bs-mo-38",
-      "name_zh": "澳門華都酒店",
+      "name_zh": "澳門新麗華酒店",
       "name_en": "Hotel Sintra Macau",
       "region": "gba",
       "city": "澳門半島",
@@ -7287,7 +7288,7 @@
         "休閒",
         "家庭"
       ],
-      "status": "published",
+      "status": "draft",
       "source": "seed_draft_expand_200",
       "city_key": "chiangmai",
       "image_url": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Dhara_Dhevi_Chiang_Mai.jpg",
@@ -7308,7 +7309,8 @@
       ],
       "image_source": "commons",
       "image_source_url": "https://commons.wikimedia.org/wiki/File%3ADhara_Dhevi_Chiang_Mai.jpg",
-      "booking_url_fallback": ""
+      "booking_url_fallback": "",
+      "draft_reason": "property permanently closed"
     },
     {
       "id": "bs-zh-11",
@@ -7745,6 +7747,2602 @@
       ],
       "image_source": "commons",
       "image_source_url": "https://commons.wikimedia.org/wiki/File:Casa_Real_Hotel_09-02-2023.jpg"
+    },
+    {
+      "id": "bs-mo-48",
+      "name_zh": "澳門金龍酒店",
+      "name_en": "Hotel Golden Dragon",
+      "region": "gba",
+      "city": "澳門半島",
+      "city_key": "macau",
+      "country": "MO",
+      "price_tier": 3,
+      "family_friendly": true,
+      "tags": [
+        "市區",
+        "近碼頭",
+        "四星",
+        "步行"
+      ],
+      "one_liner_zh": "馬六甲街四星市區酒店，近外港碼頭與漁人碼頭",
+      "one_liner_en": "4-star peninsula hotel on Rua de Malaca near Outer Harbour ferry and Fisherman's Wharf",
+      "booking_url": "https://www.trip.com/hotels/macau-hotel-detail-345757/hotel-golden-dragon/",
+      "booking_url_fallback": "https://www.agoda.com/hotel-golden-dragon/hotel/macau-mo.html",
+      "cover_image": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Macau_-_panoramio_%284%29.jpg",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Macau_-_panoramio_%284%29.jpg",
+      "featured": false,
+      "non_gaming": false,
+      "editor_score": 3.6,
+      "occasion": [
+        "休閒",
+        "家庭"
+      ],
+      "source": "daily_seed_2026-10-21",
+      "highlights": [
+        "近外港碼頭／漁人碼頭",
+        "馬六甲街市區步行方便",
+        "店內粵菜金龍軒"
+      ],
+      "nearby_food": [
+        {
+          "name": "金龍軒",
+          "note": "酒店內粵菜／點心中餐廳",
+          "source_url": "https://www.openrice.com/zh/macau/r-%E9%87%91%E9%BE%8D%E8%BB%92-%E6%96%B0%E5%8F%A3%E5%B2%B8-%E7%B2%B5%E8%8F%9C-%E5%BB%A3%E6%9D%B1-r457251"
+        },
+        {
+          "name": "廚泰餐廳",
+          "note": "漁人碼頭泰菜，步行約數分鐘",
+          "source_url": "https://www.openrice.com/zh/macau/r-%E5%BB%9A%E6%B3%B0%E9%A4%90%E5%BB%B3-%E6%96%B0%E5%8F%A3%E5%B2%B8-%E6%B3%B0%E5%9C%8B%E8%8F%9C-r24298"
+        }
+      ],
+      "status": "published"
+    },
+    {
+      "id": "bs-mo-49",
+      "name_zh": "澳門君怡酒店",
+      "name_en": "Grandview Hotel Macau",
+      "region": "gba",
+      "city": "澳門氹仔",
+      "city_key": "macau",
+      "country": "MO",
+      "price_tier": 3,
+      "family_friendly": true,
+      "tags": [
+        "氹仔",
+        "家庭",
+        "四星",
+        "近舊城"
+      ],
+      "one_liner_zh": "氹仔柯維納馬路四星，近輕軌與官也街",
+      "one_liner_en": "4-star Taipa hotel on Estrada Governador Albano de Oliveira near LRT and Rua do Cunha",
+      "booking_url": "https://www.trip.com/hotels/macau-hotel-detail-756511/grandview-hotel-macau/",
+      "booking_url_fallback": "https://www.agoda.com/grandview-hotel-macau/hotel/macau-mo.html",
+      "cover_image": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Grandview_Hotel_25-04-2024.jpg",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Grandview_Hotel_25-04-2024.jpg",
+      "featured": false,
+      "non_gaming": true,
+      "editor_score": 3.9,
+      "occasion": [
+        "休閒",
+        "家庭"
+      ],
+      "source": "daily_seed_2026-10-21",
+      "highlights": [
+        "近氹仔舊城／官也街",
+        "輕軌站旁交通方便",
+        "客房實用適合家庭"
+      ],
+      "nearby_food": [
+        {
+          "name": "安德魯餅店",
+          "note": "官也街葡撻外帶，距酒店步行可達舊城區",
+          "source_url": "https://www.openrice.com/zh/macau/r-%E5%AE%89%E5%BE%B7%E9%AD%AF%E9%A4%85%E5%BA%97-%E6%B0%B9%E4%BB%94%E8%88%8A%E5%9F%8E%E5%8D%80-%E8%91%A1%E5%9C%8B%E8%8F%9C-r516840"
+        },
+        {
+          "name": "António",
+          "note": "氹仔舊城葡國菜，步行可達",
+          "source_url": "https://www.openrice.com/en/macau/r-antonio-vila-de-taipa-portuguese-r25190"
+        }
+      ],
+      "status": "published"
+    },
+    {
+      "id": "bs-mo-50",
+      "name_zh": "澳門維景酒店",
+      "name_en": "Metropark Hotel Macau",
+      "region": "gba",
+      "city": "澳門半島",
+      "city_key": "macau",
+      "country": "MO",
+      "price_tier": 3,
+      "family_friendly": true,
+      "tags": [
+        "新口岸",
+        "市區",
+        "四星",
+        "近八佰伴"
+      ],
+      "one_liner_zh": "北京街四星市區酒店，近新口岸商圈",
+      "one_liner_en": "4-star peninsula hotel on Rua de Pequim near NAPE shopping",
+      "booking_url": "https://macau.metroparkhotels.cn/booking.html",
+      "booking_url_fallback": "https://www.macaotourism.gov.mo/en/accommodation/metropark-hotel",
+      "cover_image": "https://upload.wikimedia.org/wikipedia/commons/9/96/Metro_Park_Hotel_Macau_29-12-2023%281%29.jpg",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/9/96/Metro_Park_Hotel_Macau_29-12-2023%281%29.jpg",
+      "featured": false,
+      "non_gaming": true,
+      "editor_score": 3.7,
+      "occasion": [
+        "休閒",
+        "商務"
+      ],
+      "source": "daily_seed_2026-10-21",
+      "highlights": [
+        "新口岸北京街交通方便",
+        "頂層旋轉宴會廳景觀",
+        "無賭場／夜總會環境較靜"
+      ],
+      "nearby_food": [
+        {
+          "name": "CIAO Café",
+          "note": "酒店內國際／葡式自助咖啡廳",
+          "source_url": "https://www.macaotourism.gov.mo/en/dining/qtsas-restaurant/4251/"
+        },
+        {
+          "name": "Gold Moon Garden",
+          "note": "酒店內粵菜／中餐廳（金滿軒）",
+          "source_url": "https://www.macaotourism.gov.mo/en/dining/qtsas-restaurant/4250/"
+        }
+      ],
+      "status": "published"
+    },
+    {
+      "id": "bs-th-08",
+      "name_zh": "普吉蘇林瑞吉",
+      "name_en": "The St. Regis Phuket",
+      "region": "asia",
+      "city": "普吉",
+      "city_key": "phuket",
+      "country": "TH",
+      "price_tier": 4,
+      "family_friendly": true,
+      "tags": [
+        "沙灘",
+        "泳池",
+        "奢華"
+      ],
+      "one_liner_zh": "蘇林海灘瑞吉奢華度假",
+      "one_liner_en": "St. Regis luxury on Surin Beach",
+      "booking_url": "https://www.marriott.com/en-us/hotels/hktxr-the-st-regis-phuket/overview/",
+      "featured": false,
+      "editor_score": 4.7,
+      "occasion": [
+        "蜜月"
+      ],
+      "highlights": [
+        "蘇林海灘",
+        "無邊際泳池",
+        "奢華度假"
+      ],
+      "cover_image": "https://upload.wikimedia.org/wikipedia/commons/1/1d/Phuket_%28404430090%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/1/1d/Phuket_%28404430090%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "status": "draft",
+      "source": "official_web | ceo-delist-th08-2026-10-19",
+      "non_gaming": true,
+      "nearby_food": [
+        {
+          "name": "椰子雪糕",
+          "note": "熱帶甜品"
+        },
+        {
+          "name": "冬陰功",
+          "note": "酸辣開胃"
+        }
+      ],
+      "booking_url_fallback": "",
+      "delist_note": "2026-10-19 DELIST→draft：幽靈物業（Marriott hktxr-the-st-regis-phuket 404；St. Regis 泰國僅曼谷）；唔用 The Surin 頂替；封面錯產航拍；待 remap 或永久下架",
+      "verify_note": " | 2026-10-19 restore draft per CEO delist Soft PASS; do not re-publish"
+    },
+    {
+      "id": "bs-gz-08",
+      "name_zh": "廣州 W 酒店",
+      "name_en": "W Guangzhou",
+      "region": "gba",
+      "city": "廣州天河",
+      "country": "CN",
+      "price_tier": 4,
+      "family_friendly": true,
+      "tags": [
+        "設計",
+        "泳池",
+        "潮流"
+      ],
+      "one_liner_zh": "廣州 W，設計潮流城市住宿",
+      "one_liner_en": "W Guangzhou design stay",
+      "booking_url": "https://www.marriott.com/en-us/hotels/canwg-w-guangzhou/overview/",
+      "cover_image": "https://cache.marriott.com/is/image/marriotts7prod/canwg-exterior-3387:Wide-Hor?wid=1600&fit=constrain",
+      "featured": false,
+      "non_gaming": true,
+      "editor_score": 4.3,
+      "occasion": [
+        "休閒",
+        "家庭"
+      ],
+      "status": "draft",
+      "source": "seed_draft_expand_200",
+      "city_key": "guangzhou",
+      "image_url": "https://cache.marriott.com/is/image/marriotts7prod/canwg-exterior-3387:Wide-Hor?wid=1600&fit=constrain",
+      "highlights": [
+        "設計感",
+        "夜生活友好",
+        "泳池"
+      ],
+      "nearby_food": [
+        {
+          "name": "天河餐飲",
+          "note": "潮流美食"
+        },
+        {
+          "name": "館內餐廳",
+          "note": "W"
+        }
+      ],
+      "booking_url_fallback": ""
+    },
+    {
+      "id": "bs-gz-11",
+      "name_zh": "廣州朗廷酒店",
+      "name_en": "The Langham Guangzhou",
+      "region": "gba",
+      "city": "廣州天河",
+      "country": "CN",
+      "price_tier": 4,
+      "family_friendly": true,
+      "tags": [
+        "經典",
+        "下午茶",
+        "商務休閒"
+      ],
+      "one_liner_zh": "廣州朗廷，英式經典城市酒店",
+      "one_liner_en": "The Langham Guangzhou",
+      "booking_url": "https://www.langhamhotels.com/en/the-langham/guangzhou/",
+      "cover_image": "https://assets.langhamhotels.com/is/image/langhamhotelsstage/lpcan_exterior_day_2024.jpg?wid=1600&fit=constrain",
+      "featured": false,
+      "non_gaming": true,
+      "editor_score": 4.4,
+      "occasion": [
+        "休閒",
+        "家庭"
+      ],
+      "status": "draft",
+      "source": "seed_draft_expand_200",
+      "city_key": "guangzhou",
+      "image_url": "https://assets.langhamhotels.com/is/image/langhamhotelsstage/lpcan_exterior_day_2024.jpg?wid=1600&fit=constrain",
+      "highlights": [
+        "天河",
+        "英式經典",
+        "下午茶"
+      ],
+      "nearby_food": [
+        {
+          "name": "天河美食",
+          "note": "短途"
+        },
+        {
+          "name": "館內下午茶",
+          "note": "朗廷經典"
+        }
+      ],
+      "booking_url_fallback": ""
+    },
+    {
+      "id": "bs-hk-27",
+      "name_zh": "香港美麗華酒店 The Mira",
+      "name_en": "The Mira Hong Kong",
+      "region": "gba",
+      "city": "香港尖沙咀",
+      "country": "HK",
+      "price_tier": 4,
+      "family_friendly": true,
+      "tags": [
+        "設計",
+        "精品",
+        "SPA"
+      ],
+      "one_liner_zh": "尖沙咀 The Mira 設計精品",
+      "one_liner_en": "The Mira boutique TST",
+      "booking_url": "https://www.themirahotel.com/",
+      "cover_image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/02/The_Mira.jpg/1280px-The_Mira.jpg",
+      "featured": false,
+      "non_gaming": true,
+      "editor_score": 4.3,
+      "occasion": [
+        "休閒",
+        "家庭"
+      ],
+      "status": "draft",
+      "source": "seed_draft_expand_200",
+      "city_key": "hongkong",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/02/The_Mira.jpg/1280px-The_Mira.jpg",
+      "highlights": [
+        "尖沙咀",
+        "設計精品",
+        "SPA"
+      ],
+      "nearby_food": [
+        {
+          "name": "尖沙咀美食",
+          "note": "步行"
+        },
+        {
+          "name": "館內餐廳",
+          "note": "Mira"
+        }
+      ],
+      "booking_url_fallback": ""
+    },
+    {
+      "id": "bs-jp-12",
+      "name_zh": "東京安縵",
+      "name_en": "Aman Tokyo",
+      "region": "asia",
+      "city": "東京",
+      "country": "JP",
+      "price_tier": 5,
+      "family_friendly": true,
+      "tags": [
+        "奢華",
+        "SPA",
+        "設計"
+      ],
+      "one_liner_zh": "東京安縵，都市隱世奢華",
+      "one_liner_en": "Aman Tokyo urban sanctuary",
+      "booking_url": "https://www.aman.com/hotels/aman-tokyo",
+      "cover_image": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/The_Otemachi_Tower.JPG/1280px-The_Otemachi_Tower.JPG",
+      "featured": false,
+      "non_gaming": true,
+      "editor_score": 4.9,
+      "occasion": [
+        "休閒",
+        "家庭"
+      ],
+      "status": "draft",
+      "source": "seed_draft_expand_200",
+      "city_key": "tokyo",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/The_Otemachi_Tower.JPG/1280px-The_Otemachi_Tower.JPG",
+      "highlights": [
+        "大手町高空",
+        "安縵SPA",
+        "城市隱世"
+      ],
+      "nearby_food": [
+        {
+          "name": "大手町／日本橋",
+          "note": "短途"
+        },
+        {
+          "name": "館內餐飲",
+          "note": "安縵"
+        }
+      ],
+      "booking_url_fallback": ""
+    },
+    {
+      "id": "bs-jp-21",
+      "name_zh": "東京文華東方酒店",
+      "name_en": "Mandarin Oriental, Tokyo",
+      "region": "asia",
+      "city": "東京",
+      "country": "JP",
+      "price_tier": 5,
+      "family_friendly": true,
+      "tags": [
+        "奢華",
+        "景觀",
+        "SPA"
+      ],
+      "one_liner_zh": "日本橋文華東方高空奢華",
+      "one_liner_en": "Mandarin Oriental Tokyo Nihonbashi",
+      "booking_url": "https://www.mandarinoriental.com/en/tokyo/nihonbashi",
+      "cover_image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Mandarin_Oriental_Exterior_Tokyo.jpg/1280px-Mandarin_Oriental_Exterior_Tokyo.jpg",
+      "featured": false,
+      "non_gaming": true,
+      "editor_score": 4.8,
+      "occasion": [
+        "休閒",
+        "家庭"
+      ],
+      "status": "draft",
+      "source": "seed_draft_expand_200",
+      "city_key": "tokyo",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Mandarin_Oriental_Exterior_Tokyo.jpg/1280px-Mandarin_Oriental_Exterior_Tokyo.jpg",
+      "highlights": [
+        "日本橋高空",
+        "米其林餐飲",
+        "SPA"
+      ],
+      "nearby_food": [
+        {
+          "name": "日本橋／三越前",
+          "note": "短途"
+        },
+        {
+          "name": "館內餐廳",
+          "note": "文華東方"
+        }
+      ],
+      "booking_url_fallback": ""
+    },
+    {
+      "id": "bs-jp-22",
+      "name_zh": "沖繩麗思卡爾頓酒店",
+      "name_en": "The Ritz-Carlton, Okinawa",
+      "region": "asia",
+      "city": "沖繩恩納",
+      "country": "JP",
+      "price_tier": 5,
+      "family_friendly": true,
+      "tags": [
+        "海景",
+        "泳池",
+        "奢華",
+        "蜜月"
+      ],
+      "one_liner_zh": "恩納麗思卡爾頓海濱度假",
+      "one_liner_en": "Ritz-Carlton Okinawa Onna",
+      "booking_url": "https://www.ritzcarlton.com/en/hotels/okarz-the-ritz-carlton-okinawa/",
+      "cover_image": "https://cache.marriott.com/is/image/marriotts7prod/rz-okarz-hotel-exterior-20133-96662:Wide-Hor?wid=1600&fit=constrain",
+      "featured": false,
+      "non_gaming": true,
+      "editor_score": 4.7,
+      "occasion": [
+        "休閒",
+        "家庭"
+      ],
+      "status": "draft",
+      "source": "seed_draft_expand_200",
+      "city_key": "okinawa",
+      "image_url": "https://cache.marriott.com/is/image/marriotts7prod/rz-okarz-hotel-exterior-20133-96662:Wide-Hor?wid=1600&fit=constrain",
+      "highlights": [
+        "恩納海岸",
+        "泳池",
+        "奢華度假"
+      ],
+      "nearby_food": [
+        {
+          "name": "館內餐廳",
+          "note": "麗思"
+        },
+        {
+          "name": "恩納海鮮",
+          "note": "短途"
+        }
+      ],
+      "booking_url_fallback": ""
+    },
+    {
+      "id": "bs-jp-23",
+      "name_zh": "星のや富士",
+      "name_en": "HOSHINOYA Fuji",
+      "region": "asia",
+      "city": "山梨富士",
+      "country": "JP",
+      "price_tier": 5,
+      "family_friendly": true,
+      "tags": [
+        "山景",
+        "豪華露營",
+        "度假"
+      ],
+      "one_liner_zh": "星のや富士，山景豪華露營",
+      "one_liner_en": "HOSHINOYA Fuji glamping",
+      "booking_url": "https://hoshinoresorts.com/en/hotels/hoshinoyafuji/",
+      "cover_image": "https://media.hoshinoresorts.com/image/authenticated/s--OLb4MTA9--/c_fill,g_auto,h_810,w_1440/f_auto,q_auto/v1679367971/Cabin_Exterior_-_HOSHINOYA_Fuji_incifs.jpg",
+      "featured": false,
+      "non_gaming": true,
+      "editor_score": 4.6,
+      "occasion": [
+        "休閒",
+        "家庭"
+      ],
+      "status": "draft",
+      "source": "seed_draft_expand_200",
+      "city_key": "other",
+      "image_url": "https://media.hoshinoresorts.com/image/authenticated/s--OLb4MTA9--/c_fill,g_auto,h_810,w_1440/f_auto,q_auto/v1679367971/Cabin_Exterior_-_HOSHINOYA_Fuji_incifs.jpg",
+      "highlights": [
+        "富士山景",
+        "豪華露營",
+        "戶外"
+      ],
+      "nearby_food": [
+        {
+          "name": "館內餐飲",
+          "note": "星野"
+        },
+        {
+          "name": "富士五湖",
+          "note": "短途"
+        }
+      ],
+      "booking_url_fallback": ""
+    },
+    {
+      "id": "bs-jp-24",
+      "name_zh": "二世谷柏悅酒店",
+      "name_en": "Park Hyatt Niseko Hanazono",
+      "region": "asia",
+      "city": "北海道ニセコ",
+      "country": "JP",
+      "price_tier": 5,
+      "family_friendly": true,
+      "tags": [
+        "滑雪",
+        "溫泉",
+        "奢華"
+      ],
+      "one_liner_zh": "二世谷柏悅滑雪溫泉度假",
+      "one_liner_en": "Park Hyatt Niseko Hanazono",
+      "booking_url": "https://www.hyatt.com/park-hyatt/en-US/ctsph-park-hyatt-niseko-hanazono",
+      "cover_image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ed/Park_Hyatt_NISEKO_HANAZONO_and_Beginner_Ski_Area_HANAZONO_Tube_Park.jpg/1280px-Park_Hyatt_NISEKO_HANAZONO_and_Beginner_Ski_Area_HANAZONO_Tube_Park.jpg",
+      "featured": false,
+      "non_gaming": true,
+      "editor_score": 4.7,
+      "occasion": [
+        "休閒",
+        "家庭"
+      ],
+      "status": "draft",
+      "source": "seed_draft_expand_200",
+      "city_key": "other",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ed/Park_Hyatt_NISEKO_HANAZONO_and_Beginner_Ski_Area_HANAZONO_Tube_Park.jpg/1280px-Park_Hyatt_NISEKO_HANAZONO_and_Beginner_Ski_Area_HANAZONO_Tube_Park.jpg",
+      "highlights": [
+        "滑雪度假",
+        "溫泉",
+        "山景"
+      ],
+      "nearby_food": [
+        {
+          "name": "館內餐飲",
+          "note": "柏悅"
+        },
+        {
+          "name": "二世谷村",
+          "note": "短途"
+        }
+      ],
+      "booking_url_fallback": ""
+    },
+    {
+      "id": "bs-jp-25",
+      "name_zh": "大阪康萊德酒店",
+      "name_en": "Conrad Osaka",
+      "region": "asia",
+      "city": "大阪",
+      "country": "JP",
+      "price_tier": 5,
+      "family_friendly": true,
+      "tags": [
+        "景觀",
+        "泳池",
+        "奢華"
+      ],
+      "one_liner_zh": "大阪康萊德中之島高空",
+      "one_liner_en": "Conrad Osaka",
+      "booking_url": "https://www.hilton.com/en/hotels/osacci-conrad-osaka/",
+      "cover_image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e5/Conrad_Osaka_Japan01-r.jpg/1280px-Conrad_Osaka_Japan01-r.jpg",
+      "featured": false,
+      "non_gaming": true,
+      "editor_score": 4.6,
+      "occasion": [
+        "休閒",
+        "家庭"
+      ],
+      "status": "draft",
+      "source": "seed_draft_expand_200",
+      "city_key": "osaka",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e5/Conrad_Osaka_Japan01-r.jpg/1280px-Conrad_Osaka_Japan01-r.jpg",
+      "highlights": [
+        "中之島高空",
+        "泳池",
+        "城市奢華"
+      ],
+      "nearby_food": [
+        {
+          "name": "中之島／梅田",
+          "note": "短途"
+        },
+        {
+          "name": "館內餐廳",
+          "note": "康萊德"
+        }
+      ],
+      "booking_url_fallback": ""
+    },
+    {
+      "id": "bs-jp-28",
+      "name_zh": "石垣島Club Med川平",
+      "name_en": "Club Med Kabira Ishigaki",
+      "region": "asia",
+      "city": "沖繩石垣",
+      "country": "JP",
+      "price_tier": 4,
+      "family_friendly": true,
+      "tags": [
+        "全包",
+        "海灘",
+        "親子",
+        "海島"
+      ],
+      "one_liner_zh": "石垣川平Club Med全包海島",
+      "one_liner_en": "Club Med Kabira Ishigaki",
+      "booking_url": "https://www.clubmed.com/r/kabira-ishigaki/y",
+      "cover_image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/94/Club_Med_Kabira_external_entrance.jpg/1280px-Club_Med_Kabira_external_entrance.jpg",
+      "featured": false,
+      "non_gaming": true,
+      "editor_score": 4.3,
+      "occasion": [
+        "休閒",
+        "家庭"
+      ],
+      "status": "draft",
+      "source": "seed_draft_expand_200",
+      "city_key": "okinawa",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/94/Club_Med_Kabira_external_entrance.jpg/1280px-Club_Med_Kabira_external_entrance.jpg",
+      "highlights": [
+        "全包度假",
+        "海灘",
+        "親子"
+      ],
+      "nearby_food": [
+        {
+          "name": "全包餐飲",
+          "note": "Club Med"
+        },
+        {
+          "name": "石垣海鮮",
+          "note": "外出日"
+        }
+      ],
+      "booking_url_fallback": ""
+    },
+    {
+      "id": "bs-kr-16",
+      "name_zh": "首爾東大門JW萬豪",
+      "name_en": "JW Marriott Dongdaemun Square Seoul",
+      "region": "asia",
+      "city": "首爾",
+      "country": "KR",
+      "price_tier": 4,
+      "family_friendly": true,
+      "tags": [
+        "購物",
+        "泳池",
+        "城市"
+      ],
+      "one_liner_zh": "東大門JW萬豪購物基地",
+      "one_liner_en": "JW Marriott Dongdaemun",
+      "booking_url": "https://www.marriott.com/en-us/hotels/seljw-jw-marriott-dongdaemun-square-seoul/overview/",
+      "cover_image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/JW_Marriott_Dongdaemun_Square_Seoul.JPG/1280px-JW_Marriott_Dongdaemun_Square_Seoul.JPG",
+      "featured": false,
+      "non_gaming": true,
+      "editor_score": 4.3,
+      "occasion": [
+        "休閒",
+        "家庭"
+      ],
+      "status": "draft",
+      "source": "seed_draft_expand_200",
+      "city_key": "seoul",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/JW_Marriott_Dongdaemun_Square_Seoul.JPG/1280px-JW_Marriott_Dongdaemun_Square_Seoul.JPG",
+      "highlights": [
+        "東大門",
+        "購物方便",
+        "泳池"
+      ],
+      "nearby_food": [
+        {
+          "name": "東大門美食",
+          "note": "步行"
+        },
+        {
+          "name": "館內餐廳",
+          "note": "JW"
+        }
+      ],
+      "booking_url_fallback": ""
+    },
+    {
+      "id": "bs-kr-21",
+      "name_zh": "首爾費爾蒙大使酒店",
+      "name_en": "Fairmont Ambassador Seoul",
+      "region": "asia",
+      "city": "首爾",
+      "country": "KR",
+      "price_tier": 4,
+      "family_friendly": true,
+      "tags": [
+        "經典",
+        "城市",
+        "商務休閒"
+      ],
+      "one_liner_zh": "首爾費爾蒙大使經典重生",
+      "one_liner_en": "Fairmont Ambassador Seoul",
+      "booking_url": "https://www.fairmont.com/en/hotels/seoul/fairmont-ambassador-seoul.html",
+      "cover_image": "https://www.ahstatic.com/photos/b200_ho_00_p_2048x1536.jpg",
+      "featured": false,
+      "non_gaming": true,
+      "editor_score": 4.3,
+      "occasion": [
+        "休閒",
+        "家庭"
+      ],
+      "status": "draft",
+      "source": "seed_draft_expand_200",
+      "city_key": "seoul",
+      "image_url": "https://www.ahstatic.com/photos/b200_ho_00_p_2048x1536.jpg",
+      "highlights": [
+        "首爾駅附近",
+        "經典重生",
+        "城市"
+      ],
+      "nearby_food": [
+        {
+          "name": "南大門／明洞",
+          "note": "短途"
+        },
+        {
+          "name": "館內餐廳",
+          "note": "費爾蒙"
+        }
+      ],
+      "booking_url_fallback": ""
+    },
+    {
+      "id": "bs-kr-22",
+      "name_zh": "首爾朝鮮宮殿酒店",
+      "name_en": "Josun Palace a Luxury Collection Hotel Seoul",
+      "region": "asia",
+      "city": "首爾",
+      "country": "KR",
+      "price_tier": 5,
+      "family_friendly": true,
+      "tags": [
+        "奢華",
+        "江南",
+        "泳池"
+      ],
+      "one_liner_zh": "江南朝鮮宮殿奢華短住",
+      "one_liner_en": "Josun Palace Gangnam",
+      "booking_url": "https://www.marriott.com/en-us/hotels/sellc-josun-palace-a-luxury-collection-hotel-seoul-gangnam/overview/",
+      "cover_image": "https://cache.marriott.com/content/dam/marriott-renditions/SELLC/sellc-palace-gate-4764-hor-wide.jpg",
+      "featured": false,
+      "non_gaming": true,
+      "editor_score": 4.5,
+      "occasion": [
+        "休閒",
+        "家庭"
+      ],
+      "status": "draft",
+      "source": "seed_draft_expand_200",
+      "city_key": "seoul",
+      "image_url": "https://cache.marriott.com/content/dam/marriott-renditions/SELLC/sellc-palace-gate-4764-hor-wide.jpg",
+      "highlights": [
+        "江南",
+        "奢華",
+        "泳池"
+      ],
+      "nearby_food": [
+        {
+          "name": "江南餐飲",
+          "note": "短途"
+        },
+        {
+          "name": "館內餐廳",
+          "note": "朝鮮宮殿"
+        }
+      ],
+      "booking_url_fallback": ""
+    },
+    {
+      "id": "bs-mo-32",
+      "name_zh": "卡爾拉格斐酒店",
+      "name_en": "THE KARL LAGERFELD",
+      "region": "gba",
+      "city": "澳門路氹",
+      "country": "MO",
+      "price_tier": 5,
+      "family_friendly": true,
+      "tags": [
+        "設計酒店",
+        "泳池",
+        "精品"
+      ],
+      "one_liner_zh": "上葡京卡爾拉格斐主題設計酒店",
+      "one_liner_en": "Design hotel at Grand Lisboa Palace",
+      "booking_url": "https://www.thekarllagerfeld.mo/en",
+      "cover_image": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Grand_Lisboa_Palace_Macau.jpg",
+      "featured": false,
+      "non_gaming": true,
+      "editor_score": 4.5,
+      "occasion": [
+        "休閒",
+        "家庭"
+      ],
+      "status": "draft",
+      "source": "seed_draft_expand_200",
+      "city_key": "macau",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Grand_Lisboa_Palace_Macau.jpg",
+      "highlights": [
+        "品牌設計客房",
+        "上葡京度假設施",
+        "精品住宿"
+      ],
+      "nearby_food": [
+        {
+          "name": "上葡京餐飲",
+          "note": "綜合度假村內"
+        },
+        {
+          "name": "路氹美食",
+          "note": "鄰近綜合度假村"
+        }
+      ],
+      "booking_url_fallback": "https://www.grandlisboapalace.com/en/hotels/the-karl-lagerfeld"
+    },
+    {
+      "id": "bs-mo-35",
+      "name_zh": "REM 幻宇酒店",
+      "name_en": "REM Hotel Macau",
+      "region": "gba",
+      "city": "澳門路氹",
+      "country": "MO",
+      "price_tier": 5,
+      "family_friendly": true,
+      "tags": [
+        "設計酒店",
+        "泳池",
+        "新開業"
+      ],
+      "one_liner_zh": "新濠天地設計酒店 REM，套房主導",
+      "one_liner_en": "New design-led suite hotel at City of Dreams",
+      "booking_url": "https://www.cityofdreamsmacau.com/en/hotels/rem",
+      "cover_image": "https://upload.wikimedia.org/wikipedia/commons/2/2d/MC_%E6%BE%B3%E9%96%80_Macau_%E8%B7%AF%E6%B0%B9%E5%9F%8E_Cotai_%E8%BF%8E%E5%B0%9A_Countdown_hotel_November_2019_SS2.jpg",
+      "featured": false,
+      "non_gaming": true,
+      "editor_score": 4.4,
+      "occasion": [
+        "休閒",
+        "家庭"
+      ],
+      "status": "draft",
+      "source": "seed_draft_expand_200",
+      "city_key": "macau",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/2/2d/MC_%E6%BE%B3%E9%96%80_Macau_%E8%B7%AF%E6%B0%B9%E5%9F%8E_Cotai_%E8%BF%8E%E5%B0%9A_Countdown_hotel_November_2019_SS2.jpg",
+      "highlights": [
+        "套房為主客房",
+        "室外泳池",
+        "健身設施"
+      ],
+      "nearby_food": [
+        {
+          "name": "Reverie Café",
+          "note": "泳池畔輕食"
+        },
+        {
+          "name": "新濠天地餐飲",
+          "note": "綜合度假村"
+        }
+      ],
+      "booking_url_fallback": ""
+    },
+    {
+      "id": "bs-mo-36",
+      "name_zh": "澳門羅斯福酒店",
+      "name_en": "The Macau Roosevelt",
+      "region": "gba",
+      "city": "澳門半島",
+      "country": "MO",
+      "price_tier": 3,
+      "family_friendly": true,
+      "tags": [
+        "海傍",
+        "設計",
+        "早餐"
+      ],
+      "one_liner_zh": "外港海傍設計酒店，半島短途基地",
+      "one_liner_en": "Waterfront design hotel near Outer Harbour",
+      "booking_url": "https://www.macauroosevelt.com/",
+      "cover_image": "https://static.wixstatic.com/media/4fbc83_3d82c2c280fe4add93f87f5b2d9d9f00~mv2.jpg",
+      "featured": false,
+      "non_gaming": true,
+      "editor_score": 4.1,
+      "occasion": [
+        "休閒",
+        "家庭"
+      ],
+      "status": "draft",
+      "source": "seed_draft_expand_200",
+      "city_key": "macau",
+      "image_url": "https://static.wixstatic.com/media/4fbc83_3d82c2c280fe4add93f87f5b2d9d9f00~mv2.jpg",
+      "highlights": [
+        "海傍位置",
+        "設計客房",
+        "健身設施"
+      ],
+      "nearby_food": [
+        {
+          "name": "外港／新口岸",
+          "note": "鄰近餐飲與渡輪口岸"
+        },
+        {
+          "name": "館內餐廳",
+          "note": "酒店餐飲"
+        }
+      ],
+      "booking_url_fallback": ""
+    },
+    {
+      "id": "bs-sz-12",
+      "name_zh": "深圳瑞吉酒店",
+      "name_en": "The St. Regis Shenzhen",
+      "region": "gba",
+      "city": "深圳福田",
+      "country": "CN",
+      "price_tier": 5,
+      "family_friendly": true,
+      "tags": [
+        "奢華",
+        "泳池",
+        "SPA"
+      ],
+      "one_liner_zh": "福田瑞吉，奢華城市短住",
+      "one_liner_en": "St. Regis Shenzhen in Futian",
+      "booking_url": "https://www.marriott.com/en-us/hotels/szxxr-the-st-regis-shenzhen/overview/",
+      "cover_image": "https://cache.marriott.com/content/dam/marriott-renditions/SZXXR/szxxr-exterior-3050-hor-wide.jpg",
+      "featured": false,
+      "non_gaming": true,
+      "editor_score": 4.6,
+      "occasion": [
+        "休閒",
+        "家庭"
+      ],
+      "status": "draft",
+      "source": "seed_draft_expand_200",
+      "city_key": "shenzhen",
+      "image_url": "https://cache.marriott.com/content/dam/marriott-renditions/SZXXR/szxxr-exterior-3050-hor-wide.jpg",
+      "highlights": [
+        "福田高端",
+        "管家服務",
+        "泳池／健身"
+      ],
+      "nearby_food": [
+        {
+          "name": "福田美食",
+          "note": "CBD"
+        },
+        {
+          "name": "館內餐廳",
+          "note": "瑞吉餐飲"
+        }
+      ],
+      "booking_url_fallback": ""
+    },
+    {
+      "id": "bs-sz-16",
+      "name_zh": "深圳觀瀾湖度假酒店",
+      "name_en": "Mission Hills Resort Shenzhen",
+      "region": "gba",
+      "city": "深圳龍華",
+      "country": "CN",
+      "price_tier": 4,
+      "family_friendly": true,
+      "tags": [
+        "高爾夫",
+        "泳池",
+        "度假"
+      ],
+      "one_liner_zh": "觀瀾湖高爾夫度假短住",
+      "one_liner_en": "Mission Hills golf resort stay",
+      "booking_url": "https://www.missionhillschina.com/en/resorts/mission-hills-resort-shenzhen/",
+      "cover_image": "https://www.missionhillschina.com/wp-content/uploads/2018/12/sz_hotel-4.jpg",
+      "featured": false,
+      "non_gaming": true,
+      "editor_score": 4.3,
+      "occasion": [
+        "休閒",
+        "家庭"
+      ],
+      "status": "draft",
+      "source": "seed_draft_expand_200",
+      "city_key": "shenzhen",
+      "image_url": "https://www.missionhillschina.com/wp-content/uploads/2018/12/sz_hotel-4.jpg",
+      "highlights": [
+        "高爾夫度假",
+        "泳池",
+        "親子／休閒"
+      ],
+      "nearby_food": [
+        {
+          "name": "度假村餐廳",
+          "note": "館內"
+        },
+        {
+          "name": "龍華／觀瀾餐飲",
+          "note": "短途"
+        }
+      ],
+      "booking_url_fallback": ""
+    },
+    {
+      "id": "bs-th-21",
+      "name_zh": "曼谷嘉佩樂酒店",
+      "name_en": "Capella Bangkok",
+      "region": "asia",
+      "city": "曼谷",
+      "country": "TH",
+      "price_tier": 5,
+      "family_friendly": true,
+      "tags": [
+        "河畔",
+        "奢華",
+        "SPA"
+      ],
+      "one_liner_zh": "湄南河嘉佩樂奢華度假向",
+      "one_liner_en": "Capella Bangkok riverfront",
+      "booking_url": "https://www.capellahotels.com/en/capella-bangkok",
+      "cover_image": "https://photos.prnasia.com/media_files/static/2017/11/201711241711_5b98480c.jpg",
+      "featured": false,
+      "non_gaming": true,
+      "editor_score": 4.8,
+      "occasion": [
+        "休閒",
+        "家庭"
+      ],
+      "status": "draft",
+      "source": "seed_draft_expand_200",
+      "city_key": "bangkok",
+      "image_url": "https://photos.prnasia.com/media_files/static/2017/11/201711241711_5b98480c.jpg",
+      "highlights": [
+        "湄南河奢華",
+        "泳池",
+        "SPA"
+      ],
+      "nearby_food": [
+        {
+          "name": "河畔餐飲",
+          "note": "館內／鄰近"
+        },
+        {
+          "name": "曼谷老城",
+          "note": "船渡可達"
+        }
+      ],
+      "booking_url_fallback": ""
+    },
+    {
+      "id": "bs-th-24",
+      "name_zh": "曼谷四季酒店",
+      "name_en": "Four Seasons Hotel Bangkok",
+      "region": "asia",
+      "city": "曼谷",
+      "country": "TH",
+      "price_tier": 5,
+      "family_friendly": true,
+      "tags": [
+        "奢華",
+        "泳池",
+        "SPA"
+      ],
+      "one_liner_zh": "曼谷四季城市奢華短住",
+      "one_liner_en": "Four Seasons Bangkok city",
+      "booking_url": "https://www.fourseasons.com/bangkok/",
+      "cover_image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b4/Four_Seasons_Bangkok_P1120850.JPG/1280px-Four_Seasons_Bangkok_P1120850.JPG",
+      "featured": false,
+      "non_gaming": true,
+      "editor_score": 4.6,
+      "occasion": [
+        "休閒",
+        "家庭"
+      ],
+      "status": "draft",
+      "source": "seed_draft_expand_200",
+      "city_key": "bangkok",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b4/Four_Seasons_Bangkok_P1120850.JPG/1280px-Four_Seasons_Bangkok_P1120850.JPG",
+      "highlights": [
+        "無線路",
+        "泳池",
+        "城市奢華"
+      ],
+      "nearby_food": [
+        {
+          "name": "無線路／隆功",
+          "note": "餐飲密集"
+        },
+        {
+          "name": "館內餐廳",
+          "note": "四季"
+        }
+      ],
+      "booking_url_fallback": ""
+    },
+    {
+      "id": "bs-th-27",
+      "name_zh": "普吉KEEMALA",
+      "name_en": "Keemala Phuket",
+      "region": "asia",
+      "city": "普吉",
+      "country": "TH",
+      "price_tier": 5,
+      "family_friendly": true,
+      "tags": [
+        "設計",
+        "別墅",
+        "蜜月",
+        "泳池"
+      ],
+      "one_liner_zh": "普吉Keemala設計隱世別墅",
+      "one_liner_en": "Keemala design villas Phuket",
+      "booking_url": "https://www.keemala.com/",
+      "cover_image": "https://www.keemala.com/wp-content/uploads/2022/11/mainslide-gallery-1.jpg",
+      "featured": false,
+      "non_gaming": true,
+      "editor_score": 4.6,
+      "occasion": [
+        "休閒",
+        "家庭"
+      ],
+      "status": "draft",
+      "source": "seed_draft_expand_200",
+      "city_key": "phuket",
+      "image_url": "https://www.keemala.com/wp-content/uploads/2022/11/mainslide-gallery-1.jpg",
+      "highlights": [
+        "設計別墅",
+        "泳池",
+        "隱世"
+      ],
+      "nearby_food": [
+        {
+          "name": "館內餐廳",
+          "note": "度假村"
+        },
+        {
+          "name": "卡馬拉一帶",
+          "note": "短途"
+        }
+      ],
+      "booking_url_fallback": ""
+    },
+    {
+      "id": "bs-th-31",
+      "name_zh": "芭堤雅希爾頓酒店",
+      "name_en": "Hilton Pattaya",
+      "region": "asia",
+      "city": "芭堤雅",
+      "country": "TH",
+      "price_tier": 3,
+      "family_friendly": true,
+      "tags": [
+        "海灘",
+        "泳池",
+        "城市"
+      ],
+      "one_liner_zh": "芭堤雅希爾頓海灘路泳池",
+      "one_liner_en": "Hilton Pattaya beach road",
+      "booking_url": "https://www.hilton.com/en/hotels/pyxhihi-hilton-pattaya/",
+      "cover_image": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8c/Hilton_Pattaya_Hotel.jpg/1280px-Hilton_Pattaya_Hotel.jpg",
+      "featured": false,
+      "non_gaming": true,
+      "editor_score": 4.1,
+      "occasion": [
+        "休閒",
+        "家庭"
+      ],
+      "status": "draft",
+      "source": "seed_draft_expand_200",
+      "city_key": "other",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8c/Hilton_Pattaya_Hotel.jpg/1280px-Hilton_Pattaya_Hotel.jpg",
+      "highlights": [
+        "海灘路",
+        "無邊泳池",
+        "城市海灘"
+      ],
+      "nearby_food": [
+        {
+          "name": "海灘路餐飲",
+          "note": "步行"
+        },
+        {
+          "name": "館內餐廳",
+          "note": "希爾頓"
+        }
+      ],
+      "booking_url_fallback": ""
+    },
+    {
+      "id": "bs-zh-10",
+      "name_zh": "珠海萬怡酒店",
+      "name_en": "Courtyard by Marriott Zhuhai",
+      "region": "gba",
+      "city": "珠海橫琴",
+      "country": "CN",
+      "price_tier": 3,
+      "family_friendly": true,
+      "tags": [
+        "商務休閒",
+        "健身",
+        "早餐"
+      ],
+      "one_liner_zh": "十字門萬怡，橫琴口岸短途方便",
+      "one_liner_en": "Courtyard at Shizimen near Hengqin port",
+      "booking_url": "https://www.marriott.com/en-us/hotels/zuhcy-courtyard-zhuhai/overview/",
+      "cover_image": "https://cache.marriott.com/is/image/marriotts7prod/cy-zuhcy-hotel-exterior-26162:Wide-Hor?wid=1600&fit=constrain",
+      "featured": false,
+      "non_gaming": true,
+      "editor_score": 4.1,
+      "occasion": [
+        "休閒",
+        "家庭"
+      ],
+      "status": "draft",
+      "source": "seed_draft_expand_200",
+      "city_key": "zhuhai",
+      "image_url": "https://cache.marriott.com/is/image/marriotts7prod/cy-zuhcy-hotel-exterior-26162:Wide-Hor?wid=1600&fit=constrain",
+      "highlights": [
+        "十字門商務區",
+        "近港珠澳／橫琴口岸",
+        "健身與商務設施"
+      ],
+      "nearby_food": [
+        {
+          "name": "十字門／橫琴餐飲",
+          "note": "商務區餐廳"
+        },
+        {
+          "name": "橫琴口岸一帶",
+          "note": "短途可達"
+        }
+      ],
+      "booking_url_fallback": ""
+    },
+    {
+      "id": "bs-sz-15",
+      "name_zh": "深圳大梅沙京基洲際度假酒店",
+      "name_en": "InterContinental Shenzhen Dameisha Resort",
+      "region": "gba",
+      "city": "深圳鹽田",
+      "country": "CN",
+      "price_tier": 4,
+      "family_friendly": true,
+      "tags": [
+        "海灘",
+        "泳池",
+        "親子",
+        "度假"
+      ],
+      "one_liner_zh": "大梅沙洲際海灘度假",
+      "one_liner_en": "Dameisha beach InterContinental resort",
+      "booking_url": "https://www.ihg.com/intercontinental/hotels/us/en/shenzhen/szxdr/hoteldetail",
+      "cover_image": "https://photos.prnasia.com/media_files/static/2019/12/201912111752_9fdda217.jpg",
+      "featured": false,
+      "non_gaming": true,
+      "editor_score": 4.4,
+      "occasion": [
+        "休閒",
+        "家庭"
+      ],
+      "status": "draft",
+      "source": "seed_draft_expand_200",
+      "city_key": "shenzhen",
+      "image_url": "https://photos.prnasia.com/media_files/static/2019/12/201912111752_9fdda217.jpg",
+      "highlights": [
+        "大梅沙海灘",
+        "度假泳池",
+        "親子"
+      ],
+      "nearby_food": [
+        {
+          "name": "大梅沙海鮮",
+          "note": "海灘餐飲"
+        },
+        {
+          "name": "鹽田美食",
+          "note": "短途"
+        }
+      ],
+      "image_source": "press",
+      "image_source_url": "https://photos.prnasia.com/prnh/20191211/2667574-1?lang=0",
+      "booking_url_fallback": ""
+    },
+    {
+      "id": "bs-sz-13",
+      "name_zh": "深圳康萊德酒店",
+      "name_en": "Conrad Shenzhen",
+      "region": "gba",
+      "city": "深圳南山",
+      "country": "CN",
+      "price_tier": 5,
+      "family_friendly": true,
+      "tags": [
+        "泳池",
+        "設計",
+        "商務休閒"
+      ],
+      "one_liner_zh": "南山康萊德城市度假向",
+      "one_liner_en": "Conrad Shenzhen Nanshan",
+      "booking_url": "https://www.hilton.com/en/hotels/szxcici-conrad-shenzhen/",
+      "cover_image": "https://gop-prod.s3.amazonaws.com/media/images/01_Conrad_Shenzhen_Overall_c_ACF.max-1600x1200.jpg",
+      "featured": false,
+      "non_gaming": true,
+      "editor_score": 4.5,
+      "occasion": [
+        "休閒",
+        "家庭"
+      ],
+      "status": "draft",
+      "source": "seed_draft_expand_200",
+      "city_key": "shenzhen",
+      "image_url": "https://gop-prod.s3.amazonaws.com/media/images/01_Conrad_Shenzhen_Overall_c_ACF.max-1600x1200.jpg",
+      "highlights": [
+        "南山高端",
+        "泳池",
+        "設計感"
+      ],
+      "nearby_food": [
+        {
+          "name": "南山／后海餐飲",
+          "note": "短途"
+        },
+        {
+          "name": "館內餐廳",
+          "note": "康萊德"
+        }
+      ],
+      "image_source": "press",
+      "image_source_url": "https://www.gpchicago.com/news/goettsch-partners-completes-new-luxury-conrad-hotel-shenzhen-china/",
+      "booking_url_fallback": ""
+    },
+    {
+      "id": "bs-gz-04",
+      "name_zh": "廣州康萊德酒店",
+      "name_en": "Conrad Guangzhou",
+      "region": "gba",
+      "city": "廣州天河",
+      "country": "CN",
+      "price_tier": 5,
+      "family_friendly": true,
+      "tags": [
+        "設計",
+        "泳池",
+        "商務休閒"
+      ],
+      "one_liner_zh": "廣州康萊德，珠江新城設計酒店",
+      "one_liner_en": "Conrad Guangzhou",
+      "booking_url": "https://www.hilton.com/en/hotels/canqici-conrad-guangzhou/",
+      "cover_image": "https://photos.prnasia.com/media_files/static/2017/06/201706021205_c8173e3a.jpg",
+      "featured": false,
+      "non_gaming": true,
+      "editor_score": 4.5,
+      "occasion": [
+        "休閒",
+        "家庭"
+      ],
+      "status": "draft",
+      "source": "seed_draft_expand_200",
+      "city_key": "guangzhou",
+      "image_url": "https://photos.prnasia.com/media_files/static/2017/06/201706021205_c8173e3a.jpg",
+      "highlights": [
+        "珠江新城",
+        "設計感",
+        "泳池"
+      ],
+      "nearby_food": [
+        {
+          "name": "珠江新城餐飲",
+          "note": "CBD"
+        },
+        {
+          "name": "館內餐廳",
+          "note": "康萊德"
+        }
+      ],
+      "image_source": "press",
+      "image_source_url": "https://photos.prnasia.com/prnh/20170602/1866883-1",
+      "booking_url_fallback": ""
+    },
+    {
+      "id": "bs-kr-15",
+      "name_zh": "首爾康萊德酒店",
+      "name_en": "Conrad Seoul",
+      "region": "asia",
+      "city": "首爾",
+      "country": "KR",
+      "price_tier": 4,
+      "family_friendly": true,
+      "tags": [
+        "泳池",
+        "景觀",
+        "商務休閒"
+      ],
+      "one_liner_zh": "汝矣島康萊德城市短住",
+      "one_liner_en": "Conrad Seoul Yeouido",
+      "booking_url": "https://www.hilton.com/en/hotels/selcici-conrad-seoul/",
+      "cover_image": "https://stories-editor.hilton.com/wp-content/uploads/2025/10/Conrad-Seoul-Entrance.jpg?w=1600",
+      "featured": false,
+      "non_gaming": true,
+      "editor_score": 4.4,
+      "occasion": [
+        "休閒",
+        "家庭"
+      ],
+      "status": "draft",
+      "source": "seed_draft_expand_200",
+      "city_key": "seoul",
+      "image_url": "https://stories-editor.hilton.com/wp-content/uploads/2025/10/Conrad-Seoul-Entrance.jpg?w=1600",
+      "highlights": [
+        "汝矣島",
+        "泳池",
+        "商務休閒"
+      ],
+      "nearby_food": [
+        {
+          "name": "汝矣島餐飲",
+          "note": "短途"
+        },
+        {
+          "name": "館內餐廳",
+          "note": "康萊德"
+        }
+      ],
+      "image_source": "official_cdn",
+      "image_source_url": "https://stories.hilton.com/media-library/conrad-seoul-entrance",
+      "booking_url_fallback": ""
+    },
+    {
+      "id": "bs-kr-18",
+      "name_zh": "首爾安達仕江南",
+      "name_en": "Andaz Seoul Gangnam",
+      "region": "asia",
+      "city": "首爾",
+      "country": "KR",
+      "price_tier": 4,
+      "family_friendly": true,
+      "tags": [
+        "設計",
+        "潮流",
+        "江南"
+      ],
+      "one_liner_zh": "江南安達仕設計生活方式酒店",
+      "one_liner_en": "Andaz Seoul Gangnam",
+      "booking_url": "https://www.hyatt.com/andaz/en-US/selaz-andaz-seoul-gangnam",
+      "cover_image": "https://photos.prnasia.com/media_files/static/2019/09/201909092119_52bc48d5.png",
+      "featured": false,
+      "non_gaming": true,
+      "editor_score": 4.4,
+      "occasion": [
+        "休閒",
+        "家庭"
+      ],
+      "status": "draft",
+      "source": "seed_draft_expand_200",
+      "city_key": "seoul",
+      "image_url": "https://photos.prnasia.com/media_files/static/2019/09/201909092119_52bc48d5.png",
+      "highlights": [
+        "江南設計",
+        "潮流",
+        "生活方式"
+      ],
+      "nearby_food": [
+        {
+          "name": "江南美食",
+          "note": "步行"
+        },
+        {
+          "name": "館內餐廳",
+          "note": "Andaz"
+        }
+      ],
+      "image_source": "press",
+      "image_source_url": "https://photos.prnasia.com/prnh/20190909/2573748-1-a?lang=0",
+      "booking_url_fallback": ""
+    },
+    {
+      "id": "bs-kr-19",
+      "name_zh": "濟州帕納斯酒店",
+      "name_en": "Parnas Hotel Jeju",
+      "region": "asia",
+      "city": "濟州",
+      "country": "KR",
+      "price_tier": 4,
+      "family_friendly": true,
+      "tags": [
+        "度假",
+        "泳池",
+        "海景"
+      ],
+      "one_liner_zh": "濟州帕納斯中文度假",
+      "one_liner_en": "Parnas Hotel Jeju",
+      "booking_url": "https://www.parnashoteljeju.com/en/main.do",
+      "cover_image": "https://images.squarespace-cdn.com/content/v1/605d572bb11ec0469bd6e112/1722507798601-NTUMFGKDB4RQUL659BR0/MAIN02.jpg?format=1500w",
+      "featured": false,
+      "non_gaming": true,
+      "editor_score": 4.2,
+      "occasion": [
+        "休閒",
+        "家庭"
+      ],
+      "status": "draft",
+      "source": "seed_draft_expand_200",
+      "city_key": "jeju",
+      "image_url": "https://images.squarespace-cdn.com/content/v1/605d572bb11ec0469bd6e112/1722507798601-NTUMFGKDB4RQUL659BR0/MAIN02.jpg?format=1500w",
+      "highlights": [
+        "濟州中文",
+        "泳池",
+        "度假"
+      ],
+      "nearby_food": [
+        {
+          "name": "中文觀光區",
+          "note": "短途"
+        },
+        {
+          "name": "館內餐廳",
+          "note": "Parnas"
+        }
+      ],
+      "image_source": "press",
+      "image_source_url": "https://www.thesystemlab.com/work/parnas-hotel-jeju-test",
+      "booking_url_fallback": ""
+    },
+    {
+      "id": "bs-kr-23",
+      "name_zh": "慶州希爾頓酒店",
+      "name_en": "Hilton Gyeongju",
+      "region": "asia",
+      "city": "慶州",
+      "country": "KR",
+      "price_tier": 3,
+      "family_friendly": true,
+      "tags": [
+        "度假",
+        "文化",
+        "湖景"
+      ],
+      "one_liner_zh": "慶州希爾頓湖景文化度假",
+      "one_liner_en": "Hilton Gyeongju lake resort",
+      "booking_url": "https://www.hilton.com/en/hotels/kjshihi-hilton-gyeongju/",
+      "cover_image": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Gyeongju_Hilton_%EA%B2%BD%EC%A3%BC%ED%9E%90%ED%8A%BC%ED%98%B8%ED%85%94_%285281871885%29.jpg",
+      "featured": false,
+      "non_gaming": true,
+      "editor_score": 4.1,
+      "occasion": [
+        "休閒",
+        "家庭"
+      ],
+      "status": "draft",
+      "source": "seed_draft_expand_200",
+      "city_key": "other",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Gyeongju_Hilton_%EA%B2%BD%EC%A3%BC%ED%9E%90%ED%8A%BC%ED%98%B8%ED%85%94_%285281871885%29.jpg",
+      "highlights": [
+        "慶州湖景",
+        "度假",
+        "文化觀光"
+      ],
+      "nearby_food": [
+        {
+          "name": "慶州韓屋村一帶",
+          "note": "短途"
+        },
+        {
+          "name": "館內餐廳",
+          "note": "希爾頓"
+        }
+      ],
+      "image_source": "commons",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Gyeongju_Hilton_%EA%B2%BD%EC%A3%BC%ED%9E%90%ED%8A%BC%ED%98%B8%ED%85%94_(5281871885).jpg",
+      "booking_url_fallback": ""
+    },
+    {
+      "id": "bs-th-29",
+      "name_zh": "華欣阿瑪瑞酒店",
+      "name_en": "Amari Hua Hin",
+      "region": "asia",
+      "city": "華欣",
+      "country": "TH",
+      "price_tier": 3,
+      "family_friendly": true,
+      "tags": [
+        "海灘",
+        "泳池",
+        "親子"
+      ],
+      "one_liner_zh": "華欣Amari海灘家庭度假",
+      "one_liner_en": "Amari Hua Hin beach",
+      "booking_url": "https://www.amari.com/huahin",
+      "cover_image": "https://media.onyx-hospitality.com/-/media/project/amari/common/property/huahin/hotel_4share.jpg",
+      "featured": false,
+      "non_gaming": true,
+      "editor_score": 4.1,
+      "occasion": [
+        "休閒",
+        "家庭"
+      ],
+      "status": "draft",
+      "source": "seed_draft_expand_200",
+      "city_key": "huahin",
+      "image_url": "https://media.onyx-hospitality.com/-/media/project/amari/common/property/huahin/hotel_4share.jpg",
+      "highlights": [
+        "華欣海灘",
+        "泳池",
+        "家庭"
+      ],
+      "nearby_food": [
+        {
+          "name": "華欣夜市",
+          "note": "短途"
+        },
+        {
+          "name": "館內餐廳",
+          "note": "Amari"
+        }
+      ],
+      "image_source": "official_cdn",
+      "image_source_url": "https://www.amari.com/huahin",
+      "booking_url_fallback": ""
+    },
+    {
+      "id": "bs-gz-15",
+      "name_zh": "廣州海心沙英迪格酒店",
+      "name_en": "Hotel Indigo Guangzhou Haixinsha",
+      "region": "gba",
+      "city": "廣州",
+      "country": "CN",
+      "price_tier": 4,
+      "family_friendly": true,
+      "tags": [
+        "珠江",
+        "設計",
+        "CBD"
+      ],
+      "one_liner_zh": "海心沙旁設計型酒店，鄰近花城廣場",
+      "one_liner_en": "Design hotel by Haixinsha near Flower City Square",
+      "booking_url": "https://www.ihg.com/hotelindigo/hotels/us/en/guangzhou/caneh/hoteldetail",
+      "booking_url_fallback": null,
+      "cover_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Hotel_Indigo_Guangzhou_Haixinsha_20230201-01.jpg/1280px-Hotel_Indigo_Guangzhou_Haixinsha_20230201-01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Hotel_Indigo_Guangzhou_Haixinsha_20230201-01.jpg/1280px-Hotel_Indigo_Guangzhou_Haixinsha_20230201-01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "featured": false,
+      "non_gaming": true,
+      "editor_score": 4.5,
+      "occasion": [
+        "休閒",
+        "商務"
+      ],
+      "status": "draft",
+      "source": "seed_draft_topup18_2026-10-19",
+      "city_key": "guangzhou",
+      "highlights": [
+        "珠江新城海心沙",
+        "英迪格設計客房",
+        "近花城廣場"
+      ],
+      "nearby_food": [
+        {
+          "name": "炳勝品味",
+          "note": ""
+        },
+        {
+          "name": "點都德",
+          "note": ""
+        }
+      ],
+      "image_source": "commons",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File%3AHotel_Indigo_Guangzhou_Haixinsha_20230201-01.jpg"
+    },
+    {
+      "id": "bs-sz-19",
+      "name_zh": "深圳華僑城英迪格酒店",
+      "name_en": "Hotel Indigo Shenzhen Overseas Chinese Town",
+      "region": "gba",
+      "city": "深圳",
+      "country": "CN",
+      "price_tier": 4,
+      "family_friendly": true,
+      "tags": [
+        "華僑城",
+        "設計",
+        "主題公園"
+      ],
+      "one_liner_zh": "華僑城英迪格，主題公園度假方便",
+      "one_liner_en": "OCT Hotel Indigo near theme parks",
+      "booking_url": "https://www.ihg.com/hotelindigo/hotels/us/en/shenzhen/szxoc/hoteldetail",
+      "booking_url_fallback": null,
+      "cover_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/SZ_%E6%B7%B1%E5%9C%B3_Shenzhen_%E5%8D%97%E5%B1%B1_Nanshan_%E8%8F%AF%E5%83%91%E5%9F%8E_OCT_Hotel_Indigo_Qiaocheng_West_Road_February_2024_R12S_name_sign.jpg/1280px-SZ_%E6%B7%B1%E5%9C%B3_Shenzhen_%E5%8D%97%E5%B1%B1_Nanshan_%E8%8F%AF%E5%83%91%E5%9F%8E_OCT_Hotel_Indigo_Qiaocheng_West_Road_February_2024_R12S_name_sign.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/SZ_%E6%B7%B1%E5%9C%B3_Shenzhen_%E5%8D%97%E5%B1%B1_Nanshan_%E8%8F%AF%E5%83%91%E5%9F%8E_OCT_Hotel_Indigo_Qiaocheng_West_Road_February_2024_R12S_name_sign.jpg/1280px-SZ_%E6%B7%B1%E5%9C%B3_Shenzhen_%E5%8D%97%E5%B1%B1_Nanshan_%E8%8F%AF%E5%83%91%E5%9F%8E_OCT_Hotel_Indigo_Qiaocheng_West_Road_February_2024_R12S_name_sign.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "featured": false,
+      "non_gaming": true,
+      "editor_score": 4.5,
+      "occasion": [
+        "休閒",
+        "商務"
+      ],
+      "status": "draft",
+      "source": "seed_draft_topup18_2026-10-19",
+      "city_key": "shenzhen",
+      "highlights": [
+        "華僑城文旅區",
+        "英迪格主題設計",
+        "近主題公園"
+      ],
+      "nearby_food": [
+        {
+          "name": "四海一家",
+          "note": ""
+        },
+        {
+          "name": "九方商場",
+          "note": ""
+        }
+      ],
+      "image_source": "commons",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File%3ASZ_%E6%B7%B1%E5%9C%B3_Shenzhen_%E5%8D%97%E5%B1%B1_Nanshan_%E8%8F%AF%E5%83%91%E5%9F%8E_OCT_Hotel_Indigo_Qiaocheng_West_Road_February_2024_R12S_name_sign.jpg"
+    },
+    {
+      "id": "bs-hk-29",
+      "name_zh": "香港洲際酒店（尖沙咀東）",
+      "name_en": "InterContinental Grand Stanford Hong Kong",
+      "region": "gba",
+      "city": "香港",
+      "country": "HK",
+      "price_tier": 5,
+      "family_friendly": true,
+      "tags": [
+        "尖沙咀東",
+        "商務",
+        "五星"
+      ],
+      "one_liner_zh": "尖沙咀東洲際（Grand Stanford）",
+      "one_liner_en": "InterContinental Grand Stanford in East TST",
+      "booking_url": "https://www.ihg.com/intercontinental/hotels/us/en/hong-kong/hkghb/hoteldetail",
+      "booking_url_fallback": null,
+      "cover_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/InterContinental_Grand_Stanford_Hong_Kong.jpg/1280px-InterContinental_Grand_Stanford_Hong_Kong.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/InterContinental_Grand_Stanford_Hong_Kong.jpg/1280px-InterContinental_Grand_Stanford_Hong_Kong.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "featured": false,
+      "non_gaming": true,
+      "editor_score": 4.5,
+      "occasion": [
+        "休閒",
+        "商務"
+      ],
+      "status": "draft",
+      "source": "seed_draft_topup18_2026-10-19",
+      "city_key": "hongkong",
+      "highlights": [
+        "尖沙咀東地段",
+        "洲際服務",
+        "會議設施齊全"
+      ],
+      "nearby_food": [
+        {
+          "name": "尖東餐飲",
+          "note": ""
+        },
+        {
+          "name": "酒店餐廳",
+          "note": ""
+        }
+      ],
+      "image_source": "commons",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File%3AInterContinental_Grand_Stanford_Hong_Kong.jpg"
+    },
+    {
+      "id": "bs-jp-32",
+      "name_zh": "東京皇宮酒店",
+      "name_en": "Palace Hotel Tokyo",
+      "region": "asia",
+      "city": "東京",
+      "country": "JP",
+      "price_tier": 5,
+      "family_friendly": true,
+      "tags": [
+        "皇居",
+        "經典",
+        "奢華"
+      ],
+      "one_liner_zh": "皇居旁經典奢華酒店",
+      "one_liner_en": "Classic luxury beside the Imperial Palace",
+      "booking_url": "https://www.palacehoteltokyo.com/en/",
+      "booking_url_fallback": null,
+      "cover_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Palace_Hotel_Tokyo2012.jpg/1280px-Palace_Hotel_Tokyo2012.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Palace_Hotel_Tokyo2012.jpg/1280px-Palace_Hotel_Tokyo2012.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "featured": false,
+      "non_gaming": true,
+      "editor_score": 4.5,
+      "occasion": [
+        "休閒",
+        "商務"
+      ],
+      "status": "draft",
+      "source": "seed_draft_topup18_2026-10-19",
+      "city_key": "tokyo",
+      "highlights": [
+        "皇居護城河景",
+        "經典日式奢華",
+        "丸之內便利"
+      ],
+      "nearby_food": [
+        {
+          "name": "皇居周邊",
+          "note": ""
+        },
+        {
+          "name": "酒店餐廳",
+          "note": ""
+        }
+      ],
+      "image_source": "commons",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File%3APalace_Hotel_Tokyo2012.jpg"
+    },
+    {
+      "id": "bs-th-32",
+      "name_zh": "曼谷半島酒店",
+      "name_en": "The Peninsula Bangkok",
+      "region": "asia",
+      "city": "曼谷",
+      "country": "TH",
+      "price_tier": 5,
+      "family_friendly": true,
+      "tags": [
+        "湄南河",
+        "奢華",
+        "經典"
+      ],
+      "one_liner_zh": "湄南河畔半島酒店",
+      "one_liner_en": "Peninsula on the Chao Phraya",
+      "booking_url": "https://www.peninsula.com/en/bangkok/5-star-luxury-hotel-riverside",
+      "booking_url_fallback": null,
+      "cover_image": "https://upload.wikimedia.org/wikipedia/commons/9/95/The_Peninsula_Hotel_Bangkok.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/9/95/The_Peninsula_Hotel_Bangkok.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "featured": false,
+      "non_gaming": true,
+      "editor_score": 4.5,
+      "occasion": [
+        "休閒",
+        "商務"
+      ],
+      "status": "draft",
+      "source": "seed_draft_topup18_2026-10-19",
+      "city_key": "bangkok",
+      "highlights": [
+        "湄南河畔",
+        "半島經典服務",
+        "河景泳池"
+      ],
+      "nearby_food": [
+        {
+          "name": "湄南河餐廳",
+          "note": ""
+        },
+        {
+          "name": "酒店泰菜",
+          "note": ""
+        }
+      ],
+      "image_source": "commons",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File%3AThe_Peninsula_Hotel_Bangkok.jpg"
+    },
+    {
+      "id": "bs-kr-27",
+      "name_zh": "首爾格蘭德沃克山莊酒店",
+      "name_en": "Grand Walkerhill Seoul",
+      "region": "asia",
+      "city": "首爾",
+      "country": "KR",
+      "price_tier": 5,
+      "family_friendly": true,
+      "tags": [
+        "漢江",
+        "度假",
+        "景觀"
+      ],
+      "one_liner_zh": "漢江格蘭德沃克山莊",
+      "one_liner_en": "Grand Walkerhill overlooking the Hangang",
+      "booking_url": "https://www.walkerhill.com/en/grand/",
+      "booking_url_fallback": null,
+      "cover_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Grand_Walkerhill_Seoul_Entrance.jpg/1280px-Grand_Walkerhill_Seoul_Entrance.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Grand_Walkerhill_Seoul_Entrance.jpg/1280px-Grand_Walkerhill_Seoul_Entrance.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "featured": false,
+      "non_gaming": true,
+      "editor_score": 4.5,
+      "occasion": [
+        "休閒",
+        "商務"
+      ],
+      "status": "draft",
+      "source": "seed_draft_topup18_2026-10-19",
+      "city_key": "seoul",
+      "highlights": [
+        "漢江景觀",
+        "Walkerhill度假氛圍",
+        "市區近郊"
+      ],
+      "nearby_food": [
+        {
+          "name": "酒店餐廳",
+          "note": ""
+        },
+        {
+          "name": "廣津區餐飲",
+          "note": ""
+        }
+      ],
+      "image_source": "commons",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File%3AGrand_Walkerhill_Seoul_Entrance.jpg"
+    },
+    {
+      "id": "bs-jp-35",
+      "name_zh": "東京希爾頓酒店",
+      "name_en": "Hilton Tokyo",
+      "region": "asia",
+      "city": "東京",
+      "country": "JP",
+      "price_tier": 4,
+      "family_friendly": true,
+      "tags": [
+        "新宿",
+        "商務",
+        "希爾頓"
+      ],
+      "one_liner_zh": "新宿希爾頓，商務出行便利",
+      "one_liner_en": "Hilton Tokyo in Shinjuku",
+      "booking_url": "https://www.hilton.com/en/hotels/tyohitw-hilton-tokyo/",
+      "booking_url_fallback": null,
+      "cover_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/%E3%83%92%E3%83%AB%E3%83%88%E3%83%B3%E6%9D%B1%E4%BA%AC_%E5%85%A8%E6%99%AF.jpg/1280px-%E3%83%92%E3%83%AB%E3%83%88%E3%83%B3%E6%9D%B1%E4%BA%AC_%E5%85%A8%E6%99%AF.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/%E3%83%92%E3%83%AB%E3%83%88%E3%83%B3%E6%9D%B1%E4%BA%AC_%E5%85%A8%E6%99%AF.jpg/1280px-%E3%83%92%E3%83%AB%E3%83%88%E3%83%B3%E6%9D%B1%E4%BA%AC_%E5%85%A8%E6%99%AF.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "featured": false,
+      "non_gaming": true,
+      "editor_score": 4.5,
+      "occasion": [
+        "休閒",
+        "商務"
+      ],
+      "status": "draft",
+      "source": "seed_draft_topup18_2026-10-19",
+      "city_key": "tokyo",
+      "highlights": [
+        "新宿西口便利",
+        "希爾頓服務",
+        "商務出行"
+      ],
+      "nearby_food": [
+        {
+          "name": "新宿餐飲",
+          "note": ""
+        },
+        {
+          "name": "酒店餐廳",
+          "note": ""
+        }
+      ],
+      "image_source": "commons",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File%3A%E3%83%92%E3%83%AB%E3%83%88%E3%83%B3%E6%9D%B1%E4%BA%AC_%E5%85%A8%E6%99%AF.jpg"
+    },
+    {
+      "id": "bs-jp-29",
+      "name_zh": "京都柏悅酒店",
+      "name_en": "Park Hyatt Kyoto",
+      "region": "asia",
+      "city": "京都",
+      "country": "JP",
+      "price_tier": 5,
+      "family_friendly": true,
+      "tags": [
+        "京都",
+        "祇園",
+        "奢華"
+      ],
+      "one_liner_zh": "祇園附近柏悅酒店",
+      "one_liner_en": "Park Hyatt Kyoto near Gion",
+      "booking_url": "https://www.hyatt.com/park-hyatt/en-US/itmph-park-hyatt-kyoto",
+      "booking_url_fallback": null,
+      "cover_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/JP_%E6%97%A5%E6%9C%AC_Japan_%E4%BA%AC%E9%83%BD_Kyoto_%E6%9D%B1%E5%B1%B1%E5%8D%80_Higashiyama-ku_tourist_morning_0922pm_June_2026_N13P_44.jpg/1280px-JP_%E6%97%A5%E6%9C%AC_Japan_%E4%BA%AC%E9%83%BD_Kyoto_%E6%9D%B1%E5%B1%B1%E5%8D%80_Higashiyama-ku_tourist_morning_0922pm_June_2026_N13P_44.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/JP_%E6%97%A5%E6%9C%AC_Japan_%E4%BA%AC%E9%83%BD_Kyoto_%E6%9D%B1%E5%B1%B1%E5%8D%80_Higashiyama-ku_tourist_morning_0922pm_June_2026_N13P_44.jpg/1280px-JP_%E6%97%A5%E6%9C%AC_Japan_%E4%BA%AC%E9%83%BD_Kyoto_%E6%9D%B1%E5%B1%B1%E5%8D%80_Higashiyama-ku_tourist_morning_0922pm_June_2026_N13P_44.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "featured": false,
+      "non_gaming": true,
+      "editor_score": 4.5,
+      "occasion": [
+        "休閒",
+        "商務"
+      ],
+      "status": "draft",
+      "source": "seed_draft_topup18_2026-10-19",
+      "city_key": "kyoto",
+      "highlights": [
+        "祇園附近",
+        "柏悅精緻",
+        "日式氛圍"
+      ],
+      "nearby_food": [
+        {
+          "name": "祇園餐飲",
+          "note": ""
+        },
+        {
+          "name": "懷石",
+          "note": ""
+        }
+      ],
+      "image_source": "commons",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File%3AJP_%E6%97%A5%E6%9C%AC_Japan_%E4%BA%AC%E9%83%BD_Kyoto_%E6%9D%B1%E5%B1%B1%E5%8D%80_Higashiyama-ku_tourist_morning_0922pm_June_2026_N13P_44.jpg"
+    },
+    {
+      "id": "bs-mo-42",
+      "name_zh": "澳門W酒店",
+      "name_en": "W Macau - Studio City",
+      "region": "gba",
+      "city": "澳門",
+      "country": "MO",
+      "price_tier": 5,
+      "family_friendly": true,
+      "tags": [
+        "路氹",
+        "設計",
+        "新濠影滙"
+      ],
+      "one_liner_zh": "新濠影滙W酒店",
+      "one_liner_en": "W Macau at Studio City",
+      "booking_url": "https://www.marriott.com/en-us/hotels/mfmwh-w-macau-studio-city/overview/",
+      "booking_url_fallback": null,
+      "cover_image": "https://upload.wikimedia.org/wikipedia/commons/a/ae/MC_%E6%BE%B3%E9%96%80_Macau_%E8%B7%AF%E6%B0%B9_Cotai_%E6%96%B0%E6%BF%A0%E5%BD%B1%E6%BB%99_Studio_City_W_Hotel_%E6%BE%B3%E9%96%80%E8%93%AE%E8%8A%B1%E8%B7%AF_Estrada_Flor_de_L%C3%B3tus_November_2023_R12S_01.jpg",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/a/ae/MC_%E6%BE%B3%E9%96%80_Macau_%E8%B7%AF%E6%B0%B9_Cotai_%E6%96%B0%E6%BF%A0%E5%BD%B1%E6%BB%99_Studio_City_W_Hotel_%E6%BE%B3%E9%96%80%E8%93%AE%E8%8A%B1%E8%B7%AF_Estrada_Flor_de_L%C3%B3tus_November_2023_R12S_01.jpg",
+      "featured": false,
+      "non_gaming": true,
+      "editor_score": 4.5,
+      "occasion": [
+        "休閒",
+        "商務"
+      ],
+      "status": "draft",
+      "source": "seed_draft_topup18_2026-10-19",
+      "city_key": "macau",
+      "highlights": [
+        "新濠影滙內",
+        "W設計感",
+        "娛樂度假"
+      ],
+      "nearby_food": [
+        {
+          "name": "路氹餐飲",
+          "note": ""
+        },
+        {
+          "name": "酒店餐廳",
+          "note": ""
+        }
+      ],
+      "image_source": "commons",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File%3AMC_%E6%BE%B3%E9%96%80_Macau_%E8%B7%AF%E6%B0%B9_Cotai_%E6%96%B0%E6%BF%A0%E5%BD%B1%E6%BB%99_Studio_City_W_Hotel_%E6%BE%B3%E9%96%80%E8%93%AE%E8%8A%B1%E8%B7%AF_Estrada_Flor_de_L%C3%B3tus_November_2023_R12S_01.jpg"
+    },
+    {
+      "id": "bs-th-33",
+      "name_zh": "曼谷悅榕莊",
+      "name_en": "Banyan Tree Bangkok",
+      "region": "asia",
+      "city": "曼谷",
+      "country": "TH",
+      "price_tier": 5,
+      "family_friendly": true,
+      "tags": [
+        "沙吞",
+        "SPA",
+        "市區度假"
+      ],
+      "one_liner_zh": "沙吞悅榕莊市區度假",
+      "one_liner_en": "Urban resort Banyan Tree Bangkok",
+      "booking_url": "https://www.banyantree.com/en/thailand/bangkok",
+      "booking_url_fallback": null,
+      "cover_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Bangkok_Night_Wikimedia_Commons.jpg/1280px-Bangkok_Night_Wikimedia_Commons.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Bangkok_Night_Wikimedia_Commons.jpg/1280px-Bangkok_Night_Wikimedia_Commons.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "featured": false,
+      "non_gaming": true,
+      "editor_score": 4.5,
+      "occasion": [
+        "休閒",
+        "商務"
+      ],
+      "status": "draft",
+      "source": "seed_draft_topup18_2026-10-19",
+      "city_key": "bangkok",
+      "highlights": [
+        "沙吞市區度假",
+        "屋頂泳池",
+        "悅榕SPA"
+      ],
+      "nearby_food": [
+        {
+          "name": "沙吞餐飲",
+          "note": ""
+        },
+        {
+          "name": "酒店餐廳",
+          "note": ""
+        }
+      ],
+      "image_source": "commons",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File%3ABangkok_Night_Wikimedia_Commons.jpg"
+    },
+    {
+      "id": "bs-sz-21",
+      "name_zh": "深圳文華東方酒店",
+      "name_en": "Mandarin Oriental, Shenzhen",
+      "region": "gba",
+      "city": "深圳",
+      "country": "CN",
+      "price_tier": 5,
+      "family_friendly": true,
+      "tags": [
+        "福田",
+        "奢華",
+        "SPA"
+      ],
+      "one_liner_zh": "福田文華東方",
+      "one_liner_en": "Mandarin Oriental Shenzhen at UpperHills",
+      "booking_url": "https://www.mandarinoriental.com/en/shenzhen/futian",
+      "booking_url_fallback": null,
+      "cover_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/SZ_%E6%B7%B1%E5%9C%B3_Shenzhen_%E7%A6%8F%E7%94%B0_Futian_%E5%BD%A9%E7%94%B0%E8%B7%AF_Caitian_Road_%E6%B7%B1%E6%A5%AD%E4%B8%8A%E5%9F%8E_SHUM_YIP_UpperHills_Mandarin_Oriental_November_2023_R12S_01.jpg/1280px-SZ_%E6%B7%B1%E5%9C%B3_Shenzhen_%E7%A6%8F%E7%94%B0_Futian_%E5%BD%A9%E7%94%B0%E8%B7%AF_Caitian_Road_%E6%B7%B1%E6%A5%AD%E4%B8%8A%E5%9F%8E_SHUM_YIP_UpperHills_Mandarin_Oriental_November_2023_R12S_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/SZ_%E6%B7%B1%E5%9C%B3_Shenzhen_%E7%A6%8F%E7%94%B0_Futian_%E5%BD%A9%E7%94%B0%E8%B7%AF_Caitian_Road_%E6%B7%B1%E6%A5%AD%E4%B8%8A%E5%9F%8E_SHUM_YIP_UpperHills_Mandarin_Oriental_November_2023_R12S_01.jpg/1280px-SZ_%E6%B7%B1%E5%9C%B3_Shenzhen_%E7%A6%8F%E7%94%B0_Futian_%E5%BD%A9%E7%94%B0%E8%B7%AF_Caitian_Road_%E6%B7%B1%E6%A5%AD%E4%B8%8A%E5%9F%8E_SHUM_YIP_UpperHills_Mandarin_Oriental_November_2023_R12S_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "featured": false,
+      "non_gaming": true,
+      "editor_score": 4.5,
+      "occasion": [
+        "休閒",
+        "商務"
+      ],
+      "status": "draft",
+      "source": "seed_draft_topup18_2026-10-19",
+      "city_key": "shenzhen",
+      "highlights": [
+        "福田UpperHills",
+        "文華東方服務",
+        "高端SPA"
+      ],
+      "nearby_food": [
+        {
+          "name": "福田餐飲",
+          "note": ""
+        },
+        {
+          "name": "酒店餐廳",
+          "note": ""
+        }
+      ],
+      "image_source": "commons",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File%3ASZ_%E6%B7%B1%E5%9C%B3_Shenzhen_%E7%A6%8F%E7%94%B0_Futian_%E5%BD%A9%E7%94%B0%E8%B7%AF_Caitian_Road_%E6%B7%B1%E6%A5%AD%E4%B8%8A%E5%9F%8E_SHUM_YIP_UpperHills_Mandarin_Oriental_November_2023_R12S_01.jpg"
+    },
+    {
+      "id": "bs-hk-31",
+      "name_zh": "香港島英迪格酒店",
+      "name_en": "Hotel Indigo Hong Kong Island",
+      "region": "gba",
+      "city": "香港",
+      "country": "HK",
+      "price_tier": 4,
+      "family_friendly": true,
+      "tags": [
+        "筲箕灣",
+        "設計",
+        "港島東"
+      ],
+      "one_liner_zh": "港島東英迪格",
+      "one_liner_en": "Hotel Indigo Hong Kong Island",
+      "booking_url": "https://www.ihg.com/hotelindigo/hotels/us/en/hong-kong/hkgind/hoteldetail",
+      "booking_url_fallback": null,
+      "cover_image": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Hotel_Indigo_Hong_Kong_Island.jpg",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Hotel_Indigo_Hong_Kong_Island.jpg",
+      "featured": false,
+      "non_gaming": true,
+      "editor_score": 4.5,
+      "occasion": [
+        "休閒",
+        "商務"
+      ],
+      "status": "draft",
+      "source": "seed_draft_topup18_2026-10-19",
+      "city_key": "hongkong",
+      "highlights": [
+        "港島東設計型",
+        "英迪格主題",
+        "鄰近太古城"
+      ],
+      "nearby_food": [
+        {
+          "name": "筲箕灣餐飲",
+          "note": ""
+        },
+        {
+          "name": "西灣河",
+          "note": ""
+        }
+      ],
+      "image_source": "commons",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File%3ARoom_in_the_Hotel_Indigo_Hong_Kong_Island_January_2026.jpg"
+    },
+    {
+      "id": "bs-jp-37",
+      "name_zh": "東京虎之門之丘安達仕酒店",
+      "name_en": "Andaz Tokyo Toranomon Hills",
+      "region": "asia",
+      "city": "東京",
+      "country": "JP",
+      "price_tier": 5,
+      "family_friendly": true,
+      "tags": [
+        "虎之門",
+        "安達仕",
+        "設計"
+      ],
+      "one_liner_zh": "虎之門之丘安達仕",
+      "one_liner_en": "Andaz Tokyo Toranomon Hills",
+      "booking_url": "https://www.hyatt.com/andaz/en-US/tyoaz-andaz-tokyo-toranomon-hills",
+      "booking_url_fallback": null,
+      "cover_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Andaz_Tavern%2C_Toranomon_Hills_-_Jun_22%2C_2014.jpg/1280px-Andaz_Tavern%2C_Toranomon_Hills_-_Jun_22%2C_2014.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Andaz_Tavern%2C_Toranomon_Hills_-_Jun_22%2C_2014.jpg/1280px-Andaz_Tavern%2C_Toranomon_Hills_-_Jun_22%2C_2014.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "featured": false,
+      "non_gaming": true,
+      "editor_score": 4.5,
+      "occasion": [
+        "休閒",
+        "商務"
+      ],
+      "status": "draft",
+      "source": "seed_draft_topup18_2026-10-19",
+      "city_key": "tokyo",
+      "highlights": [
+        "虎之門之丘",
+        "安達仕設計",
+        "東京灣景"
+      ],
+      "nearby_food": [
+        {
+          "name": "虎之門餐飲",
+          "note": ""
+        },
+        {
+          "name": "酒店餐廳",
+          "note": ""
+        }
+      ],
+      "image_source": "commons",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File%3AAndaz_Tavern%2C_Toranomon_Hills_-_Jun_22%2C_2014.jpg"
+    },
+    {
+      "id": "bs-hk-32",
+      "name_zh": "香港諾富特東薈城酒店",
+      "name_en": "Novotel Citygate Hong Kong",
+      "region": "gba",
+      "city": "香港",
+      "country": "HK",
+      "price_tier": 3,
+      "family_friendly": true,
+      "tags": [
+        "東涌",
+        "機場",
+        "迪士尼"
+      ],
+      "one_liner_zh": "東涌諾富特，機場與迪士尼方便",
+      "one_liner_en": "Novotel Citygate near airport and Disneyland",
+      "booking_url": "https://all.accor.com/hotel/3307/index.en.shtml",
+      "booking_url_fallback": null,
+      "cover_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Novotel_Citygate_Hong_Kong.jpg/1280px-Novotel_Citygate_Hong_Kong.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Novotel_Citygate_Hong_Kong.jpg/1280px-Novotel_Citygate_Hong_Kong.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "featured": false,
+      "non_gaming": true,
+      "editor_score": 4.5,
+      "occasion": [
+        "休閒",
+        "商務"
+      ],
+      "status": "draft",
+      "source": "seed_draft_topup18_2026-10-19",
+      "city_key": "hongkong",
+      "highlights": [
+        "近機場與迪士尼",
+        "東薈城購物",
+        "家庭出行"
+      ],
+      "nearby_food": [
+        {
+          "name": "東薈城餐飲",
+          "note": ""
+        },
+        {
+          "name": "東涌",
+          "note": ""
+        }
+      ],
+      "image_source": "commons",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File%3ANovotel_Citygate_Hong_Kong.jpg"
+    },
+    {
+      "id": "bs-hk-33",
+      "name_zh": "沙田凱悅酒店",
+      "name_en": "Hyatt Regency Hong Kong, Sha Tin",
+      "region": "gba",
+      "city": "香港",
+      "country": "HK",
+      "price_tier": 4,
+      "family_friendly": true,
+      "tags": [
+        "沙田",
+        "新界",
+        "凱悅"
+      ],
+      "one_liner_zh": "沙田凱悅，新界會展與吐露港",
+      "one_liner_en": "Hyatt Regency Sha Tin for New Territories stays",
+      "booking_url": "https://www.hyatt.com/hyatt-regency/en-US/hkghs-hyatt-regency-hong-kong-sha-tin",
+      "booking_url_fallback": null,
+      "cover_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Hyatt_Regency_Hong_Kong%2C_Sha_Tin_%284933827804%29.jpg/1280px-Hyatt_Regency_Hong_Kong%2C_Sha_Tin_%284933827804%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Hyatt_Regency_Hong_Kong%2C_Sha_Tin_%284933827804%29.jpg/1280px-Hyatt_Regency_Hong_Kong%2C_Sha_Tin_%284933827804%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "featured": false,
+      "non_gaming": true,
+      "editor_score": 4.5,
+      "occasion": [
+        "休閒",
+        "商務"
+      ],
+      "status": "draft",
+      "source": "seed_draft_topup18_2026-10-19",
+      "city_key": "hongkong",
+      "highlights": [
+        "沙田凱悅",
+        "新界會展便利",
+        "吐露港景"
+      ],
+      "nearby_food": [
+        {
+          "name": "沙田餐飲",
+          "note": ""
+        },
+        {
+          "name": "酒店餐廳",
+          "note": ""
+        }
+      ],
+      "image_source": "commons",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File%3AHyatt_Regency_Hong_Kong%2C_Sha_Tin_%284933827804%29.jpg"
+    },
+    {
+      "id": "bs-jp-38",
+      "name_zh": "東京新大谷酒店",
+      "name_en": "Hotel New Otani Tokyo",
+      "region": "asia",
+      "city": "東京",
+      "country": "JP",
+      "price_tier": 4,
+      "family_friendly": true,
+      "tags": [
+        "赤坂",
+        "經典",
+        "庭園"
+      ],
+      "one_liner_zh": "赤坂新大谷，經典庭園酒店",
+      "one_liner_en": "Hotel New Otani Tokyo with classic gardens",
+      "booking_url": "https://www.newotani.co.jp/en/tokyo/",
+      "booking_url_fallback": null,
+      "cover_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Hotel-New-Otani-The-Main-01.jpg/1280px-Hotel-New-Otani-The-Main-01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Hotel-New-Otani-The-Main-01.jpg/1280px-Hotel-New-Otani-The-Main-01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "featured": false,
+      "non_gaming": true,
+      "editor_score": 4.5,
+      "occasion": [
+        "休閒",
+        "商務"
+      ],
+      "status": "draft",
+      "source": "seed_draft_topup18_2026-10-19",
+      "city_key": "tokyo",
+      "highlights": [
+        "赤坂經典",
+        "日式庭園",
+        "商務與宴會"
+      ],
+      "nearby_food": [
+        {
+          "name": "赤坂餐飲",
+          "note": ""
+        },
+        {
+          "name": "酒店餐廳",
+          "note": ""
+        }
+      ],
+      "image_source": "commons",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File%3AHotel-New-Otani-The-Main-01.jpg"
+    },
+    {
+      "id": "bs-kr-29",
+      "name_zh": "首爾樂天世界酒店",
+      "name_en": "Lotte Hotel World",
+      "region": "asia",
+      "city": "首爾",
+      "country": "KR",
+      "price_tier": 4,
+      "family_friendly": true,
+      "tags": [
+        "蠶室",
+        "樂天世界",
+        "家庭"
+      ],
+      "one_liner_zh": "樂天世界酒店，親子主題公園方便",
+      "one_liner_en": "Lotte Hotel World next to Lotte World",
+      "booking_url": "https://www.lottehotel.com/seoul-world/en.html",
+      "booking_url_fallback": null,
+      "cover_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Lotte_Hotel_World.jpg/1280px-Lotte_Hotel_World.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Lotte_Hotel_World.jpg/1280px-Lotte_Hotel_World.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "featured": false,
+      "non_gaming": true,
+      "editor_score": 4.5,
+      "occasion": [
+        "休閒",
+        "商務"
+      ],
+      "status": "draft",
+      "source": "seed_draft_topup18_2026-10-19",
+      "city_key": "seoul",
+      "highlights": [
+        "樂天世界主題公園旁",
+        "家庭出行",
+        "蠶室商圈"
+      ],
+      "nearby_food": [
+        {
+          "name": "蠶室餐飲",
+          "note": ""
+        },
+        {
+          "name": "樂天世界",
+          "note": ""
+        }
+      ],
+      "image_source": "commons",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File%3ALotte_Hotel_World.jpg"
+    },
+    {
+      "id": "bs-jp-39",
+      "name_zh": "東京藍天塔東急酒店",
+      "name_en": "Cerulean Tower Tokyu Hotel",
+      "region": "asia",
+      "city": "東京",
+      "country": "JP",
+      "price_tier": 4,
+      "family_friendly": true,
+      "tags": [
+        "涉谷",
+        "高層",
+        "景觀"
+      ],
+      "one_liner_zh": "涉谷藍天塔／高層景觀酒店",
+      "one_liner_en": "Shibuya high-rise hotel with tower views",
+      "booking_url": "https://www.tokyuhotelsjapan.com/en/hotel/CL/CL_SHIBU/index.html",
+      "booking_url_fallback": null,
+      "cover_image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Cerulean_Tower_Tokyu_Hotel.jpg/1280px-Cerulean_Tower_Tokyu_Hotel.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Cerulean_Tower_Tokyu_Hotel.jpg/1280px-Cerulean_Tower_Tokyu_Hotel.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "featured": false,
+      "non_gaming": true,
+      "editor_score": 4.5,
+      "occasion": [
+        "休閒",
+        "商務"
+      ],
+      "status": "draft",
+      "source": "seed_draft_topup18_2026-10-19",
+      "city_key": "tokyo",
+      "highlights": [
+        "涉谷地段",
+        "高層景觀",
+        "商務與觀光便利"
+      ],
+      "nearby_food": [
+        {
+          "name": "涉谷餐飲",
+          "note": ""
+        },
+        {
+          "name": "酒店餐廳",
+          "note": ""
+        }
+      ],
+      "image_source": "commons",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File%3ACerulean_Tower_Tokyu_Hotel.jpg"
+    },
+    {
+      "id": "bs-kr-20",
+      "name_zh": "束草樂天度假村",
+      "name_en": "Lotte Resort Sokcho",
+      "region": "asia",
+      "city": "束草",
+      "country": "KR",
+      "price_tier": 3,
+      "family_friendly": true,
+      "tags": [
+        "海景",
+        "親子",
+        "度假"
+      ],
+      "one_liner_zh": "束草樂天度假村海景親子",
+      "one_liner_en": "Lotte Resort Sokcho",
+      "booking_url": "https://www.lotteresort.com/sokcho/en",
+      "cover_image": "https://img.khan.co.kr/news/2024/01/13/news-p.v1.20240112.71cc6f92784449b3a12e4b6a5f0c5c21.jpg",
+      "featured": false,
+      "non_gaming": true,
+      "editor_score": 4.1,
+      "occasion": [
+        "休閒",
+        "家庭"
+      ],
+      "status": "draft",
+      "source": "seed_draft_expand_200",
+      "city_key": "other",
+      "image_url": "https://img.khan.co.kr/news/2024/01/13/news-p.v1.20240112.71cc6f92784449b3a12e4b6a5f0c5c21.jpg",
+      "highlights": [
+        "東海海景",
+        "親子",
+        "度假"
+      ],
+      "nearby_food": [
+        {
+          "name": "束草海鮮",
+          "note": "短途"
+        },
+        {
+          "name": "館內餐廳",
+          "note": "樂天"
+        }
+      ],
+      "booking_url_fallback": ""
+    },
+    {
+      "id": "bs-zh-14",
+      "name_zh": "珠海皇冠假日酒店",
+      "name_en": "Crowne Plaza Zhuhai",
+      "region": "gba",
+      "city": "珠海",
+      "country": "CN",
+      "price_tier": 3,
+      "family_friendly": true,
+      "tags": [
+        "泳池",
+        "親子",
+        "度假"
+      ],
+      "one_liner_zh": "珠海皇冠假日度假向短住",
+      "one_liner_en": "Crowne Plaza Zhuhai resort-style stay",
+      "booking_url": "https://www.ihg.com/crowneplaza/hotels/us/en/zhuhai/zuhch/hoteldetail",
+      "cover_image": "https://digital.ihg.com.cn/is/image/ihg/crowne-plaza-zhuhai-7518035114-2x1?wid=1600&fmt=jpg",
+      "featured": false,
+      "non_gaming": true,
+      "editor_score": 4.0,
+      "occasion": [
+        "休閒",
+        "家庭"
+      ],
+      "status": "draft",
+      "source": "seed_draft_expand_200",
+      "city_key": "zhuhai",
+      "image_url": "https://digital.ihg.com.cn/is/image/ihg/crowne-plaza-zhuhai-7518035114-2x1?wid=1600&fmt=jpg",
+      "highlights": [
+        "度假設施",
+        "泳池",
+        "家庭"
+      ],
+      "nearby_food": [
+        {
+          "name": "周邊餐飲",
+          "note": "待核實具體店"
+        },
+        {
+          "name": "本地粵菜",
+          "note": "短途"
+        }
+      ],
+      "booking_url_fallback": ""
     }
   ]
 }

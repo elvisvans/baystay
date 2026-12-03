@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://elvisvans.github.io/baystay/sitemap.xml

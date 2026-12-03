@@ -4,64 +4,87 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>灣宿指南 BayStay｜從海灣出發，住進亞洲的清涼</title>
-  <meta name="description" content="大灣區與亞洲熱門度假村／酒店目錄。聚焦泳池、親子、SPA 與放鬆。每日專題連回站內住宿。" />
-  <link rel="stylesheet" href="assets/style.css?v=20261021b" />
+  <meta name="description" content="大灣區與亞洲熱門度假村／酒店目錄。聚焦泳池、親子、SPA 與放鬆，每日專題連回站內住宿。" />
+  <link rel="canonical" href="https://elvisvans.github.io/baystay/" />
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="灣宿指南 BayStay" />
+  <meta property="og:title" content="灣宿指南 BayStay｜從海灣出發，住進亞洲的清涼" />
+  <meta property="og:description" content="大灣區與亞洲熱門度假村／酒店目錄。聚焦泳池、親子、SPA 與放鬆，每日專題連回站內住宿。" />
+  <meta property="og:image" content="https://elvisvans.github.io/baystay/assets/hero-home.jpg" />
+  <meta property="og:url" content="https://elvisvans.github.io/baystay/" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;600;700&display=swap" />
+  <link rel="stylesheet" href="assets/style.css?v=20261203a" />
 </head>
 <body>
-  <!-- LN editorial v1 · design/ln-editorial-v1 · Soft PASS stack 0.92/0.93/0.94 · no preview banner -->
+  <a class="skip-link" href="#main">跳至主要內容</a>
 
   <header class="site-header site-header--hero">
     <div class="wrap inner">
       <a class="logo" href="index.html">灣宿指南 <span>BayStay</span></a>
       <nav class="nav" aria-label="主導航">
-        <a class="active" href="index.html">首頁</a>
+        <a class="active" aria-current="page" href="index.html">首頁</a>
         <a href="listings.html">全部住宿</a>
+        <a href="features.html">編輯專題</a>
         <a href="partner.html">合作贊助</a>
         <a href="about.html">關於</a>
       </nav>
     </div>
   </header>
 
-  <main>
-    <!-- 1. Full-bleed Hero · 竹灣 hero-home.jpg -->
-    <section class="ln-hero" aria-label="首頁 Hero">
+  <main id="main">
+    <!-- 1. Full-bleed Hero -->
+    <section class="ln-hero" aria-label="首頁主視覺">
       <div class="inner">
         <p class="eyebrow">海灣住宿編輯指南</p>
         <h1>先住下來，再慢慢走</h1>
-        <p class="sub">澳門與大灣區短途：泳池、親子與 SPA 為主軸的住宿目錄，每日專題連回站內酒店。</p>
+        <p class="sub">澳門與大灣區短途：泳池、親子與 SPA 為主軸的住宿目錄，編輯專題連回站內酒店。</p>
         <div class="ctas">
           <a class="btn-primary" href="#daily-topic">閱讀今日專題</a>
-          <a class="btn-ghost-light" href="listings.html">瀏覽住宿</a>
+          <a class="btn-ghost-light" href="listings.html">瀏覽全部住宿</a>
         </div>
       </div>
       <span class="scroll-hint" aria-hidden="true">向下瀏覽</span>
     </section>
 
-    <!-- 2. 每日專題 — larger than Featured · taipa village / Rua do Cunha -->
+    <!-- 2. 每日專題 -->
     <section class="ln-chapter chapter-topic motion-reveal" id="daily-topic" aria-label="每日專題">
       <div class="wrap-ln">
-        <p class="chapter-kicker">CHAPTER</p>
-        <h2 class="chapter-title">每日專題</h2>
-        <p class="chapter-lead">編輯精選半日節奏，圖文連回站內可訂住宿。層級高於精選卡片。</p>
+        <div class="section-head-row" style="margin-bottom:0.75rem">
+          <div>
+            <p class="chapter-kicker">CHAPTER</p>
+            <h2 class="chapter-title" style="margin-bottom:0">每日專題</h2>
+          </div>
+          <a href="features.html">查看全部專題 →</a>
+        </div>
+        <p class="chapter-lead">編輯精選半日散步與放鬆節奏，圖文直連站內住宿。</p>
         <a class="topic-stage" href="features/2026-10-21-taipa-village-halfday.html">
           <div class="copy">
-            <p class="eyebrow">每日專題</p>
+            <p class="eyebrow">編輯特輯</p>
             <h3>氹仔舊城：官也街半日</h3>
             <p class="lead">先在官也街慢慢吃、慢慢買，再走到龍環葡韻歇腳拍照。半日節奏，連回站內酒店。</p>
             <p class="meta">2026-10-21 · 澳門氹仔</p>
-            <div class="cta-row"><span class="btn-primary" style="pointer-events:none">閱讀專題</span></div>
+            <div class="cta-row"><span class="btn-primary" aria-hidden="true">閱讀專題</span></div>
           </div>
-          <div class="media" role="img" aria-label="專題封面 · 官也街／氹仔舊城 16:9" style="background-image:url('assets/features/taipa-village-16x9.jpg')"></div>
+          <div class="media">
+            <picture>
+              <source srcset="assets/features/taipa-village-16x9.webp" type="image/webp" />
+              <img src="assets/features/taipa-village-16x9.jpg" alt="氹仔舊城與官也街街景" loading="lazy" decoding="async" />
+            </picture>
+          </div>
         </a>
       </div>
     </section>
 
-    <!-- 3. City chips — secondary -->
+    <!-- 3. 城市探索 -->
     <section class="ln-chapter chapter-cities motion-reveal" aria-label="城市探索">
       <div class="wrap-ln">
         <p class="chapter-kicker">FILTER</p>
-        <h2 class="chapter-title" style="font-size:clamp(1.5rem,3vw,2rem);margin-bottom:1rem">城市探索</h2>
-        <div id="city-chips" class="chips chip-row" aria-label="城市篩選"></div>
+        <h2 class="chapter-title chapter-title--sm" style="margin-bottom:1rem">城市探索</h2>
+        <div id="city-chips" class="chips" aria-label="城市篩選"></div>
       </div>
     </section>
 
@@ -71,9 +94,9 @@
         <div class="section-head-row">
           <div>
             <p class="chapter-kicker">STAYS</p>
-            <h2 class="chapter-title" style="margin-bottom:0">精選住宿</h2>
+            <h2 class="chapter-title" id="featured-title" style="margin-bottom:0">精選住宿</h2>
           </div>
-          <a href="listings.html">查看全部 →</a>
+          <a id="featured-all-link" href="listings.html">查看全部 →</a>
         </div>
         <div id="featured" class="feat-grid"><p class="empty">載入中…</p></div>
       </div>
@@ -83,22 +106,22 @@
     <section class="ln-chapter chapter-partner motion-reveal" aria-label="合作">
       <div class="wrap-ln">
         <p class="chapter-kicker">PARTNER</p>
-        <h2 class="chapter-title">合作</h2>
-        <p class="chapter-lead">度假村與精品酒店，歡迎洽談上架或 Featured 編輯精選。</p>
-        <a class="btn-primary" href="partner.html">合作上架</a>
+        <h2 class="chapter-title">合作上架</h2>
+        <p class="chapter-lead">度假村與精品酒店，歡迎洽談目錄上架或 Featured 編輯精選。</p>
+        <a class="btn-primary" href="partner.html">了解合作方案</a>
       </div>
     </section>
 
-    <!-- 6. Value -->
+    <!-- 6. 為什麼選擇灣宿指南 -->
     <section class="ln-chapter chapter-value motion-reveal" aria-label="為什麼選擇灣宿指南">
       <div class="wrap-ln">
         <p class="chapter-kicker">WHY</p>
-        <h2 class="chapter-title" style="font-size:clamp(1.5rem,3vw,2rem)">為什麼選擇灣宿指南</h2>
+        <h2 class="chapter-title chapter-title--sm">為什麼選擇灣宿指南</h2>
         <div class="value-grid">
-          <div class="value-item"><strong>一頁篩清</strong>按城市、價位、親子、設施標籤快速過濾</div>
-          <div class="value-item"><strong>編輯精選</strong>Featured 推薦減少選錯與比價焦慮</div>
-          <div class="value-item"><strong>海灣視角</strong>澳門／大灣區出發的週末與短途優先</div>
-          <div class="value-item"><strong>住宿為主</strong>泳池、親子、SPA；綜合度假村亦可上架</div>
+          <div class="value-item"><strong>一頁篩清</strong>按城市、價位、親子與設施標籤快速過濾</div>
+          <div class="value-item"><strong>編輯精選</strong>精選推薦與實地節奏減少選錯與比價焦慮</div>
+          <div class="value-item"><strong>海灣視角</strong>澳門與大灣區出發的週末及短途優先</div>
+          <div class="value-item"><strong>住宿為主</strong>聚焦泳池、親子與 SPA 體驗，直連官網查房</div>
         </div>
       </div>
     </section>
@@ -107,41 +130,70 @@
   <footer class="site-footer">
     <div class="wrap inner">
       <span>© BayStay 灣宿指南</span>
-      <span class="credit">Hero 竹灣 · 專題氹仔舊城 Commons · 見 <a href="about.html">關於</a> · <a href="partner.html">合作</a></span>
+      <span class="credit">圖片：Wikimedia Commons／各物業 · <a href="features.html">編輯專題</a> · <a href="about.html">關於</a> · <a href="partner.html">合作</a></span>
     </div>
   </footer>
 
-  <script src="assets/common.js?v=20261021b"></script>
+  <script src="assets/common.js?v=20261203a"></script>
   <script>
-    if (typeof initMotionReveal === "function") initMotionReveal();
+    initMotionReveal();
 
-    let allFeatured = [];
+    let allListings = [];
+    let cityCounts = {};
     let cityKey = "";
 
-    function renderFeatured() {
-      let rows = allFeatured.slice();
-      if (cityKey) rows = rows.filter((l) => matchesCityChip(l, cityKey));
-      const el = document.getElementById("featured");
-      if (!rows.length) {
-        el.innerHTML = cityKey === "guangzhou"
-          ? '<p class="empty">廣州尚無上架住宿，敬請期待</p>'
-          : '<p class="empty">此城市暫無精選，試試「全部」或<a href="listings.html">瀏覽全部住宿</a></p>';
-        return;
-      }
-      const htmlFn = typeof featCardHTML === "function" ? featCardHTML : cardHTML;
-      el.innerHTML = rows.slice(0, 6).map(htmlFn).join("");
-      if (typeof hydrateCardImages === "function") hydrateCardImages(el);
-      // Cards stay visible; chapter .motion-reveal covers section — no re-play on chip filter
+    function cityLabelByKey(key) {
+      const item = CITY_CHIPS.find((c) => c.key === key);
+      return item ? item.label : "";
     }
 
-    function paintChips(counts) {
+    function renderFeatured() {
+      const el = document.getElementById("featured");
+      const titleEl = document.getElementById("featured-title");
+      const allLink = document.getElementById("featured-all-link");
+
+      let rows;
+      if (!cityKey) {
+        titleEl.textContent = "精選住宿";
+        allLink.href = "listings.html";
+        allLink.textContent = "查看全部 " + allListings.length + " 間 →";
+        rows = allListings
+          .filter((l) => l.featured)
+          .sort((a, b) => (b.editor_score || 0) - (a.editor_score || 0));
+      } else {
+        const label = cityLabelByKey(cityKey);
+        const cityRows = allListings
+          .filter((l) => matchesCityChip(l, cityKey))
+          .sort(
+            (a, b) =>
+              (b.featured ? 1 : 0) - (a.featured ? 1 : 0) ||
+              (b.editor_score || 0) - (a.editor_score || 0)
+          );
+        titleEl.textContent = label + "推薦住宿";
+        allLink.href = "listings.html?city=" + encodeURIComponent(cityKey);
+        allLink.textContent = "查看" + label + "全部 " + cityRows.length + " 間 →";
+        rows = cityRows;
+      }
+
+      if (!rows.length) {
+        const href = cityKey ? "listings.html?city=" + encodeURIComponent(cityKey) : "listings.html";
+        el.innerHTML =
+          '<p class="empty">此城市目前尚無上架住宿，歡迎<a href="' + href + '">瀏覽全部住宿</a></p>';
+        return;
+      }
+
+      el.innerHTML = rows.slice(0, 6).map(featCardHTML).join("");
+      hydrateCardImages(el);
+    }
+
+    function paintChips() {
       renderCityChips(document.getElementById("city-chips"), {
         active: cityKey,
-        counts: counts,
+        counts: cityCounts,
         showCounts: true,
         onSelect: function (k) {
           cityKey = k;
-          paintChips(counts);
+          paintChips();
           renderFeatured();
         },
       });
@@ -149,12 +201,9 @@
 
     loadListings()
       .then(function (data) {
-        var listings = data.listings;
-        allFeatured = listings
-          .filter(function (l) { return l.featured; })
-          .sort(function (a, b) { return (b.editor_score || 0) - (a.editor_score || 0); });
-        var counts = (typeof countByCityKey === "function" ? countByCityKey : window.countByCityKey)(listings);
-        paintChips(counts);
+        allListings = data.listings;
+        cityCounts = countByCityKey(allListings);
+        paintChips();
         renderFeatured();
       })
       .catch(function (e) {

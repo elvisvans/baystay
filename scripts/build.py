@@ -86,6 +86,7 @@ def build_sitemap_and_robots() -> int:
     urls: list[tuple[str, str, str]] = [
         (f"{BASE_URL}/", "1.0", "daily"),
         (f"{BASE_URL}/listings.html", "0.9", "daily"),
+        (f"{BASE_URL}/food.html", "0.8", "weekly"),
         (f"{BASE_URL}/features.html", "0.8", "weekly"),
         (f"{BASE_URL}/partner.html", "0.5", "monthly"),
         (f"{BASE_URL}/about.html", "0.5", "monthly"),

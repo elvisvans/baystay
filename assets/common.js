@@ -83,7 +83,7 @@ const SCRIPT_BASE = (function () {
 })();
 
 const FALLBACK_IMG = SCRIPT_BASE ? SCRIPT_BASE + "assets/cover-fallback.jpg" : "assets/cover-fallback.jpg";
-const CACHE_V = "20261203a";
+const CACHE_V = "20261212a";
 
 let _listingsPromise = null;
 
@@ -387,12 +387,96 @@ function renderCityChips(container, opts = {}) {
   });
 }
 
-/** Render editorial feature cards (used on features.html and article cross-links). */
+function cityLabelByKey(key) {
+  const item = CITY_CHIPS.find((c) => c.key === key);
+  return item ? item.label : key || "其他";
+}
+
+/** Aggregate nearby_food entries from listings grouped by city_key in CITY_CHIPS order. */
+function collectFoodByCity(listings) {
+  const cityOrder = CITY_CHIPS.filter((c) => !c.sep && c.key).map((c) => c.key);
+  const groupMap = {};
+
+  (listings || []).forEach((l) => {
+    const raw = l.nearby_food || l.nearby_foods || [];
+    const arr = Array.isArray(raw) ? raw : raw ? [raw] : [];
+    if (!arr.length) return;
+    const ck = l.city_key || "other";
+    if (!groupMap[ck]) {
+      groupMap[ck] = {
+        city_key: ck,
+        label: cityLabelByKey(ck),
+        stayIds: {},
+        itemMap: {},
+        items: [],
+      };
+    }
+    const g = groupMap[ck];
+    g.stayIds[l.id] = true;
+
+    arr.forEach((entry) => {
+      if (!entry) return;
+      const name = (typeof entry === "string" ? entry : entry.name_zh || entry.name || entry.title || "").trim();
+      const note = (typeof entry === "string" ? "" : entry.note || "").trim();
+      if (!name) return;
+      const key = name + "\u0000" + note;
+      if (!g.itemMap[key]) {
+        const rec = { name, note, stays: [], _staySeen: {} };
+        g.itemMap[key] = rec;
+        g.items.push(rec);
+      }
+      const rec = g.itemMap[key];
+      if (!rec._staySeen[l.id]) {
+        rec._staySeen[l.id] = true;
+        rec.stays.push({
+          id: l.id,
+          name_zh: l.name_zh,
+          city: l.city || "",
+          featured: !!l.featured,
+          editor_score: Number(l.editor_score) || 0,
+        });
+      }
+    });
+  });
+
+  const keys = Object.keys(groupMap).sort((a, b) => {
+    const ia = cityOrder.indexOf(a);
+    const ib = cityOrder.indexOf(b);
+    return (ia === -1 ? 999 : ia) - (ib === -1 ? 999 : ib);
+  });
+
+  return keys.map((ck) => {
+    const g = groupMap[ck];
+    g.items.forEach((it) => {
+      it.stays.sort(
+        (a, b) => (b.featured ? 1 : 0) - (a.featured ? 1 : 0) || b.editor_score - a.editor_score
+      );
+      delete it._staySeen;
+    });
+    g.items.sort((a, b) => b.stays.length - a.stays.length);
+    return {
+      city_key: g.city_key,
+      label: g.label,
+      stayCount: Object.keys(g.stayIds).length,
+      items: g.items,
+    };
+  });
+}
+
+/** Render editorial feature cards (used on features.html, food.html, and article cross-links). */
 function renderFeatureCards(container, opts = {}) {
   if (!container) return;
   const exclude = opts.excludeSlug || "";
   const prefix = opts.prefix || "";
-  const items = FEATURES_LIST.filter((f) => f.slug !== exclude);
+  const slugs = Array.isArray(opts.slugs) ? opts.slugs : null;
+  let items = FEATURES_LIST.filter((f) => f.slug !== exclude);
+  if (slugs && slugs.length) {
+    const bySlug = {};
+    items.forEach((f) => {
+      bySlug[f.slug] = f;
+    });
+    items = slugs.map((s) => bySlug[s]).filter(Boolean);
+  }
   container.innerHTML = items
     .map(
       (f) => `
@@ -449,6 +533,8 @@ window.initMotionReveal = initMotionReveal;
 window.initChapterNavSpy = initChapterNavSpy;
 window.matchesCityChip = matchesCityChip;
 window.countByCityKey = countByCityKey;
+window.cityLabelByKey = cityLabelByKey;
+window.collectFoodByCity = collectFoodByCity;
 window.renderCityChips = renderCityChips;
 window.renderFeatureCards = renderFeatureCards;
 window.escapeHtml = escapeHtml;
